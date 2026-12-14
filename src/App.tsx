@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 
 interface Episode {
@@ -11,7 +11,7 @@ interface Episode {
   summary: string;
   highlights: string[];
   githubUrl: string;
-  thumbnail: string;
+  artType: "aqlyntor" | "aegis" | "zepto" | "revora" | "mlops";
 }
 
 interface IntroSlide {
@@ -67,8 +67,7 @@ const EPISODES: Episode[] = [
       "Independent engineering project; advanced repository claims are not presented as validated production outcomes",
     ],
     githubUrl: "https://github.com/DeepakGIT-CYBER",
-    thumbnail:
-      "https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=900&q=80",
+    artType: "aqlyntor",
   },
   {
     code: "S01:E02",
@@ -85,8 +84,7 @@ const EPISODES: Episode[] = [
       "Python/FastAPI & SQLite backend, Next.js/TypeScript frontend & automated verification (independent prep)",
     ],
     githubUrl: "https://github.com/DeepakGIT-CYBER",
-    thumbnail:
-      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80",
+    artType: "aegis",
   },
   {
     code: "S01:E03",
@@ -103,8 +101,7 @@ const EPISODES: Episode[] = [
       "Designed for accurate, policy-aligned support responses",
     ],
     githubUrl: "https://github.com/DeepakGIT-CYBER",
-    thumbnail:
-      "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=900&q=80",
+    artType: "zepto",
   },
   {
     code: "S01:E04",
@@ -121,8 +118,7 @@ const EPISODES: Episode[] = [
       "Additional work in object recognition, image processing & CT/MRI-related simulation concepts",
     ],
     githubUrl: "https://github.com/DeepakGIT-CYBER",
-    thumbnail:
-      "https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=900&q=80",
+    artType: "revora",
   },
   {
     code: "S01:E05",
@@ -139,8 +135,7 @@ const EPISODES: Episode[] = [
       "Deployed on Render; GitHub Actions workflow configured for Google Cloud Run (unverified)",
     ],
     githubUrl: "https://github.com/DeepakGIT-CYBER",
-    thumbnail:
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+    artType: "mlops",
   },
 ];
 
@@ -253,13 +248,159 @@ const CREDENTIALS = [
   },
 ];
 
+function EpisodeArtwork({ type }: { type: Episode["artType"] }) {
+  if (type === "aqlyntor") {
+    return (
+      <svg viewBox="0 0 320 180" className="h-full w-full" aria-hidden="true">
+        <defs>
+          <linearGradient id="aqBg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stopColor="#1d0b18" />
+            <stop offset="100%" stopColor="#090c1a" />
+          </linearGradient>
+        </defs>
+        <rect width="320" height="180" fill="url(#aqBg)" />
+        <circle cx="160" cy="90" r="56" fill="#e5132b" opacity="0.14" />
+        <circle cx="160" cy="90" r="38" stroke="#ff576a" strokeWidth="1.5" strokeDasharray="4 3" fill="none" />
+        <rect x="138" y="84" width="44" height="32" rx="6" fill="#171929" stroke="#ff576a" strokeWidth="2" />
+        <path d="M147 84V74a13 13 0 0 1 26 0v10" stroke="#f4f1ec" strokeWidth="2.2" fill="none" />
+        <circle cx="160" cy="100" r="4.5" fill="#ff576a" />
+        <text x="18" y="162" fill="#d4d4d8" fontSize="11" fontFamily="monospace">
+          POLICY • RBAC • RAG GUARDRAILS
+        </text>
+      </svg>
+    );
+  }
+
+  if (type === "aegis") {
+    return (
+      <svg viewBox="0 0 320 180" className="h-full w-full" aria-hidden="true">
+        <defs>
+          <linearGradient id="aeBg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stopColor="#0c1726" />
+            <stop offset="100%" stopColor="#160c1b" />
+          </linearGradient>
+        </defs>
+        <rect width="320" height="180" fill="url(#aeBg)" />
+        <rect x="24" y="26" width="272" height="128" rx="10" fill="#101522" stroke="#38bdf8" strokeOpacity="0.45" />
+        <rect x="38" y="42" width="110" height="16" rx="4" fill="#1e293b" />
+        <rect x="38" y="68" width="150" height="10" rx="3" fill="#334155" />
+        <polyline
+          points="38,132 82,104 124,116 168,78 212,92 276,58"
+          fill="none"
+          stroke="#38bdf8"
+          strokeWidth="2.5"
+        />
+        <circle cx="276" cy="58" r="4" fill="#34d399" />
+      </svg>
+    );
+  }
+
+  if (type === "zepto") {
+    return (
+      <svg viewBox="0 0 320 180" className="h-full w-full" aria-hidden="true">
+        <defs>
+          <linearGradient id="zpBg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stopColor="#1a0d2e" />
+            <stop offset="100%" stopColor="#0b1220" />
+          </linearGradient>
+        </defs>
+        <rect width="320" height="180" fill="url(#zpBg)" />
+        <line x1="72" y1="90" x2="160" y2="54" stroke="#a855f7" strokeWidth="2" />
+        <line x1="72" y1="90" x2="160" y2="126" stroke="#a855f7" strokeWidth="2" />
+        <line x1="160" y1="54" x2="252" y2="90" stroke="#38bdf8" strokeWidth="2" />
+        <line x1="160" y1="126" x2="252" y2="90" stroke="#38bdf8" strokeWidth="2" />
+        <circle cx="72" cy="90" r="18" fill="#2e1065" stroke="#c084fc" strokeWidth="2" />
+        <circle cx="160" cy="54" r="14" fill="#1e1b4b" stroke="#818cf8" strokeWidth="2" />
+        <circle cx="160" cy="126" r="14" fill="#1e1b4b" stroke="#818cf8" strokeWidth="2" />
+        <circle cx="252" cy="90" r="18" fill="#082f49" stroke="#38bdf8" strokeWidth="2" />
+      </svg>
+    );
+  }
+
+  if (type === "revora") {
+    return (
+      <svg viewBox="0 0 320 180" className="h-full w-full" aria-hidden="true">
+        <defs>
+          <linearGradient id="rvBg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stopColor="#0b2324" />
+            <stop offset="100%" stopColor="#120d1d" />
+          </linearGradient>
+        </defs>
+        <rect width="320" height="180" fill="url(#rvBg)" />
+        <rect x="34" y="96" width="22" height="52" rx="3" fill="#14b8a6" fillOpacity="0.55" />
+        <rect x="66" y="74" width="22" height="74" rx="3" fill="#2dd4bf" fillOpacity="0.7" />
+        <rect x="98" y="54" width="22" height="94" rx="3" fill="#34d399" fillOpacity="0.85" />
+        <circle cx="222" cy="88" r="38" stroke="#2dd4bf" strokeWidth="2.5" strokeDasharray="165 40" fill="none" />
+        <text x="206" y="93" fill="#f4f1ec" fontSize="13" fontFamily="sans-serif" fontWeight="bold">
+          AR/UI
+        </text>
+      </svg>
+    );
+  }
+
+  return (
+    <svg viewBox="0 0 320 180" className="h-full w-full" aria-hidden="true">
+      <defs>
+        <linearGradient id="mlBg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stopColor="#260b14" />
+          <stop offset="100%" stopColor="#0c1322" />
+        </linearGradient>
+      </defs>
+      <rect width="320" height="180" fill="url(#mlBg)" />
+      <rect x="28" y="34" width="128" height="112" rx="8" fill="#111827" stroke="#f43f5e" strokeOpacity="0.5" />
+      <rect x="42" y="52" width="76" height="8" rx="4" fill="#fb7185" />
+      <rect x="42" y="70" width="96" height="8" rx="4" fill="#34d399" />
+      <rect x="42" y="88" width="60" height="8" rx="4" fill="#94a3b8" />
+      <rect x="172" y="34" width="120" height="112" rx="8" fill="#111827" stroke="#34d399" strokeOpacity="0.45" />
+      <text x="186" y="78" fill="#34d399" fontSize="16" fontFamily="monospace" fontWeight="bold">
+        IJERST
+      </text>
+      <text x="186" y="102" fill="#e4e4e7" fontSize="12" fontFamily="monospace">
+        OCT 2026
+      </text>
+    </svg>
+  );
+}
+
 export default function App() {
   const [selectedEpisode, setSelectedEpisode] = useState<Episode | null>(null);
   const [introOpen, setIntroOpen] = useState(false);
   const [introIndex, setIntroIndex] = useState(0);
   const [introPaused, setIntroPaused] = useState(false);
+  const [introProgress, setIntroProgress] = useState(0);
+  const [soundEnabled, setSoundEnabled] = useState(true);
   const [resumeOpen, setResumeOpen] = useState(false);
   const [portraitIdx, setPortraitIdx] = useState(0);
+
+  const audioCtxRef = useRef<AudioContext | null>(null);
+
+  const playCue = (freq: number) => {
+    if (!soundEnabled) return;
+    try {
+      const AudioCtx = window.AudioContext || (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext;
+      if (!AudioCtx) return;
+      if (!audioCtxRef.current) {
+        audioCtxRef.current = new AudioCtx();
+      }
+      const ctx = audioCtxRef.current;
+      if (ctx.state === "suspended") {
+        void ctx.resume();
+      }
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = "triangle";
+      osc.frequency.setValueAtTime(freq, ctx.currentTime);
+      gain.gain.setValueAtTime(0.001, ctx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.035, ctx.currentTime + 0.04);
+      gain.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + 0.45);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start();
+      osc.stop(ctx.currentTime + 0.46);
+    } catch {
+      // Audio playback blocked or unavailable in environment
+    }
+  };
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
@@ -268,10 +409,16 @@ export default function App() {
         setResumeOpen(false);
         setSelectedEpisode(null);
       }
+      if (introOpen && e.key === " ") {
+        e.preventDefault();
+        setIntroPaused((p) => !p);
+      }
       if (introOpen && e.key === "ArrowRight") {
+        setIntroProgress(0);
         setIntroIndex((prev) => (prev + 1) % INTRO_SLIDES.length);
       }
       if (introOpen && e.key === "ArrowLeft") {
+        setIntroProgress(0);
         setIntroIndex((prev) => (prev - 1 + INTRO_SLIDES.length) % INTRO_SLIDES.length);
       }
     };
@@ -281,16 +428,36 @@ export default function App() {
 
   useEffect(() => {
     if (!introOpen || introPaused) return;
+    const stepMs = 50;
+    const durationMs = 4500;
+    const increment = (stepMs / durationMs) * 100;
+
     const timer = window.setInterval(() => {
-      setIntroIndex((prev) => (prev + 1) % INTRO_SLIDES.length);
-    }, 4200);
+      setIntroProgress((prev) => {
+        if (prev + increment >= 100) {
+          setIntroIndex((idx) => (idx + 1) % INTRO_SLIDES.length);
+          return 0;
+        }
+        return prev + increment;
+      });
+    }, stepMs);
+
     return () => window.clearInterval(timer);
   }, [introOpen, introPaused]);
 
+  useEffect(() => {
+    if (!introOpen) return;
+    const notes = [220, 277.18, 329.63];
+    playCue(notes[introIndex % notes.length]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [introIndex, introOpen]);
+
   const openIntro = () => {
     setIntroIndex(0);
+    setIntroProgress(0);
     setIntroPaused(false);
     setIntroOpen(true);
+    playCue(220);
   };
 
   const slide = INTRO_SLIDES[introIndex];
@@ -353,7 +520,7 @@ export default function App() {
       </header>
 
       {/* Hero Billboard */}
-      <section className="relative overflow-hidden border-b border-white/10 bg-gradient-to-br from-[#35070e] via-[#12090d] to-[#07070a]">
+      <section className="relative overflow-hidden border-b border-white/10 bg-gradient-to-br from-[#3d060e] via-[#15080d] to-[#07070a]">
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-8 px-5 py-10 lg:grid-cols-12 lg:py-14">
           <div className="space-y-4 lg:col-span-7">
             <div className="inline-flex items-center gap-2 rounded bg-[#e5132b]/20 px-3 py-1 text-xs font-bold tracking-wider text-[#ff576a] ring-1 ring-[#e5132b]/40">
@@ -472,11 +639,9 @@ export default function App() {
                 className="group flex flex-col overflow-hidden rounded-xl border border-white/10 bg-[#111117] text-left transition hover:border-[#e5132b]/70"
               >
                 <div className="relative aspect-video w-full overflow-hidden bg-zinc-900">
-                  <img
-                    src={ep.thumbnail}
-                    alt={ep.title}
-                    className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
-                  />
+                  <div className="h-full w-full transition duration-300 group-hover:scale-105">
+                    <EpisodeArtwork type={ep.artType} />
+                  </div>
                   <span className="absolute left-2 top-2 rounded bg-black/80 px-2 py-0.5 text-[10px] font-semibold text-zinc-200">
                     {ep.code}
                   </span>
@@ -585,65 +750,94 @@ export default function App() {
             className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 p-4 backdrop-blur-sm"
           >
             <motion.div
+              key={slide.label}
               initial={{ scale: 0.96, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
               exit={{ scale: 0.96, opacity: 0 }}
+              transition={{ duration: 0.35 }}
               onClick={(e) => e.stopPropagation()}
-              className="w-full max-w-2xl rounded-2xl border border-white/15 bg-gradient-to-b from-[#24080d] to-[#111117] p-6"
+              className="w-full max-w-2xl overflow-hidden rounded-2xl border border-white/15 bg-gradient-to-b from-[#2c070f] to-[#111117] shadow-2xl"
             >
-              <div className="flex items-center justify-between border-b border-white/10 pb-3">
-                <span className="text-xs font-bold tracking-[0.2em] text-[#ff576a]">
-                  {slide.label}
-                </span>
-                <button
-                  onClick={() => setIntroOpen(false)}
-                  className="rounded px-2 py-1 text-sm text-zinc-400 hover:bg-white/10 hover:text-white"
-                >
-                  ✕
-                </button>
+              {/* Animated Reel Progress Bar */}
+              <div className="h-1.5 w-full bg-white/10">
+                <div
+                  className="h-full bg-[#e5132b] transition-[width] duration-75 ease-linear"
+                  style={{ width: `${introProgress}%` }}
+                />
               </div>
-              <div className="py-6">
-                <div className="inline-block rounded bg-white/10 px-2.5 py-1 text-xs font-semibold text-emerald-400">
-                  {slide.metric}
-                </div>
-                <h3 className="mt-3 font-display text-3xl text-white sm:text-4xl">
-                  {slide.headline}
-                </h3>
-                <p className="mt-3 text-sm leading-relaxed text-zinc-300">{slide.caption}</p>
-              </div>
-              <div className="flex items-center justify-between border-t border-white/10 pt-4">
-                <div className="flex gap-2">
-                  <button
-                    onClick={() =>
-                      setIntroIndex((p) => (p - 1 + INTRO_SLIDES.length) % INTRO_SLIDES.length)
-                    }
-                    className="rounded border border-white/15 px-3 py-1.5 text-xs text-white hover:bg-white/10"
-                  >
-                    ← Prev
-                  </button>
-                  <button
-                    onClick={() => setIntroPaused((p) => !p)}
-                    className="rounded border border-white/15 px-3 py-1.5 text-xs text-white hover:bg-white/10"
-                  >
-                    {introPaused ? "▶ Play" : "❚❚ Pause"}
-                  </button>
-                  <button
-                    onClick={() => setIntroIndex((p) => (p + 1) % INTRO_SLIDES.length)}
-                    className="rounded border border-white/15 px-3 py-1.5 text-xs text-white hover:bg-white/10"
-                  >
-                    Next →
-                  </button>
-                </div>
-                <div className="flex gap-1.5">
-                  {INTRO_SLIDES.map((s, idx) => (
+
+              <div className="p-6">
+                <div className="flex items-center justify-between border-b border-white/10 pb-3">
+                  <span className="text-xs font-bold tracking-[0.2em] text-[#ff576a]">
+                    {introPaused ? `PAUSED • ${slide.label}` : `PLAYING • ${slide.label}`}
+                  </span>
+                  <div className="flex items-center gap-2">
                     <button
-                      key={s.label}
-                      onClick={() => setIntroIndex(idx)}
-                      className={`h-2 rounded-full transition-all ${
-                        idx === introIndex ? "w-6 bg-[#e5132b]" : "w-2 bg-white/25"
-                      }`}
-                    />
-                  ))}
+                      onClick={() => setSoundEnabled((s) => !s)}
+                      className="rounded border border-white/15 px-2.5 py-1 text-xs text-zinc-300 hover:bg-white/10 hover:text-white"
+                    >
+                      {soundEnabled ? "🔊 Sound On" : "🔇 Muted"}
+                    </button>
+                    <button
+                      onClick={() => setIntroOpen(false)}
+                      className="rounded px-2 py-1 text-sm text-zinc-400 hover:bg-white/10 hover:text-white"
+                    >
+                      ✕
+                    </button>
+                  </div>
+                </div>
+
+                <div className="py-6">
+                  <div className="inline-block rounded bg-white/10 px-2.5 py-1 text-xs font-semibold text-emerald-400">
+                    {slide.metric}
+                  </div>
+                  <h3 className="mt-3 font-display text-3xl text-white sm:text-4xl">
+                    {slide.headline}
+                  </h3>
+                  <p className="mt-3 text-sm leading-relaxed text-zinc-300">{slide.caption}</p>
+                </div>
+
+                <div className="flex items-center justify-between border-t border-white/10 pt-4">
+                  <div className="flex gap-2">
+                    <button
+                      onClick={() => {
+                        setIntroProgress(0);
+                        setIntroIndex((p) => (p - 1 + INTRO_SLIDES.length) % INTRO_SLIDES.length);
+                      }}
+                      className="rounded border border-white/15 px-3 py-1.5 text-xs text-white hover:bg-white/10"
+                    >
+                      ← Prev
+                    </button>
+                    <button
+                      onClick={() => setIntroPaused((p) => !p)}
+                      className="rounded bg-[#e5132b] px-3.5 py-1.5 text-xs font-bold text-white hover:bg-[#c81025]"
+                    >
+                      {introPaused ? "▶ Resume" : "❚❚ Pause"}
+                    </button>
+                    <button
+                      onClick={() => {
+                        setIntroProgress(0);
+                        setIntroIndex((p) => (p + 1) % INTRO_SLIDES.length);
+                      }}
+                      className="rounded border border-white/15 px-3 py-1.5 text-xs text-white hover:bg-white/10"
+                    >
+                      Next →
+                    </button>
+                  </div>
+                  <div className="flex gap-1.5">
+                    {INTRO_SLIDES.map((s, idx) => (
+                      <button
+                        key={s.label}
+                        onClick={() => {
+                          setIntroProgress(0);
+                          setIntroIndex(idx);
+                        }}
+                        className={`h-2 rounded-full transition-all ${
+                          idx === introIndex ? "w-6 bg-[#e5132b]" : "w-2 bg-white/25"
+                        }`}
+                      />
+                    ))}
+                  </div>
                 </div>
               </div>
             </motion.div>
@@ -970,11 +1164,9 @@ export default function App() {
               onClick={(e) => e.stopPropagation()}
               className="w-full max-w-xl overflow-hidden rounded-2xl border border-white/15 bg-[#111117]"
             >
-              <img
-                src={selectedEpisode.thumbnail}
-                alt={selectedEpisode.title}
-                className="h-48 w-full object-cover"
-              />
+              <div className="h-48 w-full overflow-hidden bg-zinc-900">
+                <EpisodeArtwork type={selectedEpisode.artType} />
+              </div>
               <div className="p-6">
                 <div className="flex items-start justify-between gap-4">
                   <div>
