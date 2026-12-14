@@ -35,14 +35,14 @@ const INTRO_SLIDES: IntroSlide[] = [
     label: "ACT II • INTERNSHIPS & EXPERIENCE",
     headline: "DATA SCIENCE, AI & CLOUD ENGINEERING",
     caption:
-      "6-month Data Science & AI internship at ConglomerateIT Services (Apr–Sep 2026) and Cloud Engineer internship at Rejolt EdTech (Sep–Nov 2025).",
+      "Data Science & AI internship at ConglomerateIT Services (8 Mar – 8 Sep 2026) and Cloud Engineer internship at Rejolt EdTech (Sep – Nov 2025).",
     metric: "FastAPI • Pipelines • Validation",
   },
   {
     label: "ACT III • FLAGSHIP BUILDS & RESEARCH",
     headline: "AQLYNTOR • AEGIS 3.0 • RAG & MLOPS",
     caption:
-      "PII-aware AI security gateway, research & evaluation workbench, policy-grounded RAG agents, multi-agent digital twin, and IJERST Oct 2026 paper.",
+      "AI agent governance & security framework, research & evaluation workbench, policy-grounded RAG assistant, and IJERST Oct 2026 publication.",
     metric: "Oracle Certified • M.Tech CSE",
   },
 ];
@@ -51,16 +51,16 @@ const EPISODES: Episode[] = [
   {
     code: "S01:E01",
     title: "AQLYNTOR v12.0",
-    subtitle: "AI Security Gateway & PII Governance",
+    subtitle: "AI Agent Governance & Security Framework",
     match: "98% Match",
     badge: "Top Pick",
     stack: ["FastAPI", "RAG", "Docker", "Prometheus", "GitHub Actions"],
     summary:
-      "Open-source AI security gateway and PII governance framework featuring RAG PII masking, automated red-teaming sandboxes, and Prometheus telemetry.",
+      "Independent engineering project examining policy enforcement, permission controls, RBAC, RAG guardrails, audit logging, monitoring, and security boundaries for autonomous AI-agent workflows.",
     highlights: [
-      "Real-time PII masking & policy enforcement across RAG/LLM flows",
-      "Automated red-teaming sandboxes for security validation",
-      "Prometheus telemetry & automated CI/CD via GitHub Actions",
+      "Policy enforcement, permission controls & RBAC concepts for autonomous agents",
+      "RAG guardrails, audit logging, monitoring & security inspection modules",
+      "Documented as an evolving engineering framework (claims subject to ongoing validation)",
     ],
     githubUrl: "https://github.com/DeepakGIT-CYBER",
     thumbnail:
@@ -69,16 +69,16 @@ const EPISODES: Episode[] = [
   {
     code: "S01:E02",
     title: "AEGIS 3.0",
-    subtitle: "AI Research & Evaluation Workbench",
+    subtitle: "Citizen-Centred AI Research & Evaluation Platform",
     match: "97% Match",
     badge: "Watch Now",
-    stack: ["Python", "FastAPI", "SQLAlchemy", "SQLite", "Ollama", "Next.js", "TypeScript"],
+    stack: ["Python", "FastAPI", "SQLite", "Next.js", "TypeScript"],
     summary:
-      "Open-source AI research and evaluation workbench with SHIELD LAB, Companion Lab, Memory & Control, and Governance Hub modules.",
+      "Research workbench structured around four areas—SHIELD Lab, Companion Lab, Memory & Control, and Governance Hub—examining how adults understand, challenge, correct, and govern AI-companion interactions.",
     highlights: [
-      "SHIELD LAB & Companion Lab evaluation workflows",
-      "Memory & Control inspection with SQLAlchemy & SQLite",
-      "Ollama local inference with Next.js & TypeScript UI",
+      "SHIELD Lab, Companion Lab, Memory & Control, and Governance Hub modules",
+      "Study framing, behavioural observation, consent, policy boundaries & auditability",
+      "Python/FastAPI & SQLite backend with Next.js/TypeScript frontend (independent prep)",
     ],
     githubUrl: "https://github.com/DeepakGIT-CYBER",
     thumbnail:
@@ -92,11 +92,11 @@ const EPISODES: Episode[] = [
     badge: "Top Pick",
     stack: ["Python", "FastAPI", "LangGraph", "ChromaDB"],
     summary:
-      "Policy-oriented retrieval-augmented generation assistant engineered for context-grounded support workflows.",
+      "Policy-focused retrieval-augmented generation workflow retrieving information about delivery, cancellation, and refund procedures.",
     highlights: [
-      "ChromaDB vector retrieval grounded in policy docs",
+      "ChromaDB vector retrieval grounded in support policy documents",
       "LangGraph agentic routing & multi-step execution",
-      "FastAPI backend for reliable support responses",
+      "FastAPI backend for policy-grounded support answers",
     ],
     githubUrl: "https://github.com/DeepakGIT-CYBER/zepto-capstone",
     thumbnail:
@@ -104,17 +104,17 @@ const EPISODES: Episode[] = [
   },
   {
     code: "S01:E04",
-    title: "EcoTwin AI",
-    subtitle: "Multi-Agent Urban Digital Twin",
+    title: "REVORA & Hospital AR",
+    subtitle: "Fitness Dashboard & Indoor AR Navigation",
     match: "95% Match",
-    badge: "New",
-    stack: ["Python", "Multi-Agent AI", "Data Pipelines"],
+    badge: "Portfolio",
+    stack: ["Web & AR", "Firebase", "Python", "UI Systems"],
     summary:
-      "Multi-agent digital twin framework for smart-city risk prediction and sustainable decision support.",
+      "Includes REVORA Fitness and Nutrition Dashboard (client profiles, body measurements, nutrition planning, Firebase config — private repo) and Hospital AR Navigation System (indoor hospital navigation prototype).",
     highlights: [
-      "Multi-agent simulation for urban risk & sustainability",
-      "Data pipelines for scenario modeling",
-      "Decision support for smart-city infrastructure",
+      "REVORA: Fitness & nutrition tracking with client profiles and goals",
+      "Hospital AR: Academic web prototype for indoor hospital wayfinding",
+      "Additional exploration in image processing & CT/MRI simulation concepts",
     ],
     githubUrl: "https://github.com/DeepakGIT-CYBER",
     thumbnail:
@@ -123,16 +123,16 @@ const EPISODES: Episode[] = [
   {
     code: "S01:E05",
     title: "Sentiment Analysis MLOps",
-    subtitle: "Peer-Reviewed Production Pipeline",
+    subtitle: "IJERST Published Paper & M.Tech Major Project",
     match: "96% Match",
     badge: "IJERST 2026",
-    stack: ["Python", "FastAPI", "TextBlob", "Docker", "CI/CD"],
+    stack: ["Python", "FastAPI", "TextBlob", "Docker", "HTML/CSS/JS"],
     summary:
-      "Sentiment analysis web app and REST API with automated CI/CD workflows, published in IJERST (Vol. 22, Issue 4(1), Oct 2026).",
+      "Published in IJERST (Vol. 22, Issue 4(1), pp. 86–92, Oct 14, 2026) with Dr. B. Pannalal. TextBlob polarity/subjectivity classification into positive, negative, or neutral via FastAPI REST endpoints and web UI.",
     highlights: [
-      "Published in IJERST (Vol. 22, Issue 4(1), Oct 2026)",
-      "FastAPI REST API, TextBlob classifier & web UI",
-      "Dockerized build & CI/CD pipeline",
+      "Published in IJERST (ISSN: 2319-5991, Vol. 22, Issue 4(1), Oct 14, 2026)",
+      "FastAPI REST API, Swagger docs, JSON I/O, HTML/CSS/JS UI & Docker packaging",
+      "Deployed on Render; GitHub Actions Cloud Run workflow configured",
     ],
     githubUrl: "https://github.com/DeepakGIT-CYBER/sentiment-mlops",
     thumbnail:
@@ -143,69 +143,70 @@ const EPISODES: Episode[] = [
 const EXPERIENCE = [
   {
     season: "SEASON 03",
-    role: "Data Science & AI Intern",
-    org: "ConglomerateIT Services Pvt. Ltd. (Hyderabad)",
-    period: "Apr 2026 – Sep 2026 (6 Months — Completed)",
+    role: "Data Science and AI Intern",
+    org: "ConglomerateIT Services Pvt. Ltd., Hyderabad, India",
+    period: "8 March 2026 – 8 September 2026",
     details:
-      "Built data-processing workflows, multi-stage pipelines, and model-output validation.",
+      "Processed data using Python, applied ML fundamentals, reviewed model outputs, and explored NLP, sentiment analysis, and AI-enabled application workflows.",
   },
   {
     season: "SEASON 02",
     role: "Cloud Engineer Intern",
-    org: "Rejolt EdTech (Hyderabad)",
-    period: "Sep 2025 – Nov 2025",
+    org: "Rejolt EdTech Private Limited, Hyderabad, India",
+    period: "September 2025 – November 2025",
     details:
-      "Developed FastAPI REST endpoints, TextBlob sentiment classification, and a feedback web interface.",
+      "Built Python backend request-processing components, integrated TextBlob with FastAPI endpoints, created HTML/CSS/JS UI components, and explored Docker packaging.",
   },
   {
     season: "SEASON 01",
     role: "M.Tech CSE (AI & ML) & B.Tech EEE",
-    org: "Aurora Deemed to be University & Vardhaman College of Engineering",
+    org: "Aurora Higher Education & Research Academy (2024–2026, 85% Agg.) • Vardhaman College / JNTUH (5.98/10 CGPA)",
     period: "Postgraduate AI/ML & Engineering Track",
     details:
-      "Focused on machine learning, RAG & agentic systems, distributed systems, and cloud infrastructure.",
+      "M.Tech academic requirements completed (formal degree certificate pending); B.Tech EEE Second Class.",
   },
 ];
 
 const TECH_GROUPS = [
   {
-    title: "Backend & Languages",
+    title: "Programming & AI Application Dev",
     items: [
       "Python",
-      "FastAPI",
-      "REST APIs",
       "SQL",
-      "PostgreSQL",
-      "SQLite",
+      "JavaScript",
       "HTML",
       "CSS",
-      "JavaScript",
-      "TypeScript",
-    ],
-  },
-  {
-    title: "AI, RAG & Agents",
-    items: [
+      "FastAPI",
+      "REST APIs",
       "RAG",
       "LangGraph",
       "ChromaDB",
-      "Ollama",
-      "TextBlob",
-      "Scikit-Learn",
-      "OpenCV",
-      "TensorFlow",
     ],
   },
   {
-    title: "Cloud & DevOps",
+    title: "AI, ML & Research",
+    items: [
+      "Machine Learning",
+      "Deep Learning",
+      "NLP",
+      "Sentiment Analysis",
+      "TextBlob",
+      "Technical Documentation",
+      "Literature Review",
+      "Experimental Analysis",
+    ],
+  },
+  {
+    title: "Cloud, Dev Tools & Coursework",
     items: [
       "Oracle Cloud (OCI)",
       "Docker",
       "Git",
       "GitHub",
-      "GitHub Actions",
-      "CI/CD",
-      "Next.js",
+      "Firebase",
+      "Cloud Computing",
+      "DevOps",
+      "Cyber Security",
     ],
   },
 ];
@@ -213,38 +214,38 @@ const TECH_GROUPS = [
 const CREDENTIALS = [
   {
     title: 'Published Author: "Sentimental Analysis App with MLOps"',
-    issuer: "IJERST (Vol. 22, Issue 4(1), Oct 2026)",
-    meta: "Peer-Reviewed Paper",
+    issuer: "IJERST Vol. 22, Issue 4(1), pp. 86–92 • ISSN: 2319-5991 (14 Oct 2026)",
+    meta: "Publication",
   },
   {
-    title: "OCI 2025 Generative AI Professional",
+    title: "OCI 2025 Generative AI Professional (1Z0-1127-25)",
     issuer: "Oracle Cloud",
     meta: "Score: 72%",
   },
   {
-    title: "Oracle AI Vector Search Professional",
+    title: "Oracle AI Vector Search Professional (1Z0-184-25)",
     issuer: "Oracle Cloud",
     meta: "Score: 74%",
   },
   {
-    title: "OCI 2025 AI Foundations Associate",
+    title: "OCI 2025 AI Foundations Associate (1Z0-1122-25 • OC7442188)",
     issuer: "Oracle Cloud",
     meta: "Score: 83%",
   },
   {
-    title: "AI & ML Certificate Program",
-    issuer: "Vishlesan i-Hub, IIT Patna & Masai",
-    meta: "Applied AI/ML",
+    title: "Deloitte Australia Data Analytics Job Simulation",
+    issuer: "Forage • Completed Oct 2025",
+    meta: "Job Simulation",
   },
   {
-    title: "Deloitte Australia Data Analytics Simulation",
-    issuer: "Forage",
-    meta: "Completed Oct 2025",
+    title: "Microsoft Office Specialist Associate (Office 2019)",
+    issuer: "Word, Excel, and PowerPoint",
+    meta: "MOS Associate",
   },
   {
-    title: "Public Speaking (Intro & Speaking to Inform)",
+    title: "Public Speaking (Intro 96%, Persuade 92%, Inspire 85.22%, Inform 79.89%)",
     issuer: "University of Washington • Coursera",
-    meta: "Verified Coursework",
+    meta: "Verified Courses",
   },
 ];
 
@@ -369,22 +370,21 @@ export default function App() {
             <div className="flex flex-wrap items-center gap-2 text-xs font-medium text-zinc-300 sm:text-sm">
               <span className="text-zinc-200">2026</span>
               <span>•</span>
-              <span>RAG &amp; Agentic AI</span>
+              <span>AI/ML Researcher</span>
               <span>•</span>
               <span className="font-semibold text-emerald-400">99% Match</span>
               <span>•</span>
-              <span>AI &amp; ML Engineer</span>
+              <span>Python Developer</span>
               <span>•</span>
-              <span>Cloud Infrastructure (OCI)</span>
+              <span>Backend &amp; OCI</span>
             </div>
 
             <p className="max-w-2xl text-sm leading-relaxed text-zinc-200 sm:text-base">
-              A high-stakes engineering journey pushing the boundaries of trustworthy AI. From
-              PII-aware AI security gateways and multi-agent systems to RAG pipelines and MLOps
-              workflows. Hyderabad, Telangana, India.
+              Computer Science postgraduate specialising in Artificial Intelligence and Machine
+              Learning, with experience in Python, NLP, sentiment analysis, FastAPI, RAG, and
+              AI-agent governance. Narayanpet &amp; Hyderabad, Telangana, India.
             </p>
 
-            {/* Play Intro & View Resume + Credential Badges */}
             <div className="flex flex-wrap items-center gap-3 pt-2">
               <button
                 onClick={openIntro}
@@ -413,7 +413,7 @@ export default function App() {
                 href="#experience"
                 className="rounded border border-white/15 bg-black/40 px-3.5 py-2 text-xs font-semibold text-zinc-200 hover:border-white/35"
               >
-                M.Tech CSE (AI &amp; ML)
+                M.Tech CSE (AI &amp; ML) • 85%
               </a>
             </div>
           </div>
@@ -431,14 +431,11 @@ export default function App() {
               ) : (
                 <div className="flex aspect-[4/4.1] w-full flex-col items-center justify-center bg-gradient-to-b from-[#2f080f] to-[#111117] p-6 text-center">
                   <div className="font-display text-4xl text-white">GAJULA DEEPAK</div>
-                  <p className="mt-2 text-xs text-zinc-400">
-                    Add <code className="text-zinc-200">public/deepak-portrait.jpg</code> to show
-                    your photo here.
-                  </p>
+                  <p className="mt-2 text-xs text-zinc-400">Portrait image fallback view.</p>
                 </div>
               )}
               <div className="flex items-center justify-between border-t border-white/10 bg-black/75 px-4 py-2.5 text-xs text-zinc-300">
-                <span>Gajula Deepak • Hyderabad, India</span>
+                <span>Gajula Deepak • Telangana, India</span>
                 <a href="mailto:deepakreddy162@gmail.com" className="text-[#ff576a] hover:underline">
                   deepakreddy162@gmail.com
                 </a>
@@ -493,8 +490,8 @@ export default function App() {
           </div>
 
           <div className="rounded-lg border border-white/10 bg-[#111117]/80 px-4 py-2.5 text-xs text-zinc-300">
-            <span className="font-bold text-[#ff576a]">Trending Now:</span> Python • LangGraph •
-            ChromaDB • Ollama • FastAPI • Oracle Cloud (OCI) • Docker • SQL
+            <span className="font-bold text-[#ff576a]">Trending Now:</span> Python • FastAPI •
+            LangGraph • ChromaDB • RAG • TextBlob • Oracle Cloud (OCI) • Docker • SQL
           </div>
         </section>
 
@@ -567,7 +564,7 @@ export default function App() {
       </main>
 
       <footer className="border-t border-white/10 bg-[#050507] px-5 py-6 text-center text-xs text-zinc-400">
-        DEEPAK: UNBOUND • Gajula Deepak • Hyderabad, Telangana, India
+        DEEPAK: UNBOUND • Gajula Deepak • Telangana, India • deepakreddy162@gmail.com
       </footer>
 
       {/* Play Intro Modal */}
@@ -647,7 +644,7 @@ export default function App() {
         )}
       </AnimatePresence>
 
-      {/* View Resume Modal */}
+      {/* Complete Resume Modal */}
       <AnimatePresence>
         {resumeOpen && (
           <motion.div
@@ -662,59 +659,273 @@ export default function App() {
               animate={{ scale: 1, opacity: 1 }}
               exit={{ scale: 0.96, opacity: 0 }}
               onClick={(e) => e.stopPropagation()}
-              className="max-h-[85vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-white/15 bg-[#111117] p-6"
+              className="max-h-[88vh] w-full max-w-3xl overflow-y-auto rounded-2xl border border-white/15 bg-[#111117] p-6 text-zinc-200 shadow-2xl"
             >
-              <div className="flex items-start justify-between border-b border-white/10 pb-4">
+              <div className="flex items-start justify-between gap-4 border-b border-white/10 pb-4">
                 <div>
-                  <h3 className="font-display text-3xl text-white">GAJULA DEEPAK</h3>
-                  <p className="text-xs text-zinc-400">
-                    AI &amp; ML Engineer • RAG &amp; Agentic Systems • Backend &amp; Cloud •
-                    Hyderabad, Telangana, India • deepakreddy162@gmail.com
+                  <h3 className="font-display text-3xl tracking-wide text-white sm:text-4xl">
+                    GAJULA DEEPAK
+                  </h3>
+                  <p className="text-xs font-semibold text-[#ff576a] sm:text-sm">
+                    AI/ML Researcher | Python Developer | Backend Engineering
                   </p>
+                  <p className="mt-1 text-xs text-zinc-400">
+                    Narayanpet, Telangana, India • +91 9347494081 • deepakreddy162@gmail.com
+                  </p>
+                  <div className="mt-1.5 flex flex-wrap gap-3 text-xs text-zinc-300">
+                    <a
+                      href="https://www.linkedin.com/in/deepak-reddy-463753269"
+                      target="_blank"
+                      rel="noreferrer"
+                      className="underline hover:text-white"
+                    >
+                      LinkedIn: linkedin.com/in/deepak-reddy-463753269 ↗
+                    </a>
+                    <a
+                      href="https://github.com/DeepakGIT-CYBER"
+                      target="_blank"
+                      rel="noreferrer"
+                      className="underline hover:text-white"
+                    >
+                      GitHub: github.com/DeepakGIT-CYBER ↗
+                    </a>
+                  </div>
                 </div>
                 <button
                   onClick={() => setResumeOpen(false)}
-                  className="rounded px-2 py-1 text-sm text-zinc-400 hover:bg-white/10 hover:text-white"
+                  className="rounded px-2.5 py-1 text-sm text-zinc-400 hover:bg-white/10 hover:text-white"
                 >
                   ✕
                 </button>
               </div>
-              <div className="mt-4 space-y-4 text-xs leading-relaxed text-zinc-300">
+
+              <div className="mt-5 space-y-5 text-xs leading-relaxed text-zinc-300">
+                <div>
+                  <div className="font-bold uppercase tracking-wider text-[#ff576a]">Summary</div>
+                  <p className="mt-1">
+                    Computer Science postgraduate specialising in Artificial Intelligence and Machine
+                    Learning, with internship and project experience in Python development, natural
+                    language processing, sentiment analysis, and backend APIs. Co-authored published
+                    research based on a FastAPI and TextBlob sentiment-analysis application.
+                    Independent work explores retrieval-augmented generation, AI-agent governance, and
+                    human-centred evaluation of AI-companion interactions.
+                  </p>
+                </div>
+
                 <div>
                   <div className="font-bold uppercase tracking-wider text-[#ff576a]">
-                    Internships &amp; Education
+                    Research Interests
                   </div>
+                  <p className="mt-1">
+                    Responsible and human-centred artificial intelligence; AI-companion interaction
+                    and user agency; AI governance, oversight, and accountability; reliable AI
+                    systems; retrieval-augmented generation; and safe agentic workflows.
+                  </p>
+                </div>
+
+                <div>
+                  <div className="font-bold uppercase tracking-wider text-[#ff576a]">Education</div>
                   <ul className="mt-1.5 space-y-2">
                     <li>
-                      <strong className="text-white">Data Science &amp; AI Intern</strong> —
-                      ConglomerateIT Services Pvt. Ltd., Hyderabad (Apr 2026 – Sep 2026, 6 Months —
-                      Completed): Data-processing workflows, multi-stage pipelines, model-output
-                      validation.
+                      <strong className="text-white">
+                        M.Tech Computer Science and Engineering (AI &amp; ML)
+                      </strong>{" "}
+                      — Aurora Higher Education &amp; Research Academy, Hyderabad, India (2024–2026)
+                      • Aggregate: 85% (latest reported academic aggregate). Academic requirements
+                      completed; formal degree certificate pending.
                     </li>
                     <li>
-                      <strong className="text-white">Cloud Engineer Intern</strong> — Rejolt
-                      EdTech, Hyderabad (Sep 2025 – Nov 2025): FastAPI REST endpoints, TextBlob
-                      sentiment classification, feedback web interface.
-                    </li>
-                    <li>
-                      <strong className="text-white">Education</strong> — M.Tech CSE (AI &amp; ML)
-                      at Aurora Deemed to be University &amp; B.Tech EEE at Vardhaman College of
-                      Engineering.
+                      <strong className="text-white">
+                        B.Tech Electrical and Electronics Engineering
+                      </strong>{" "}
+                      — Vardhaman College of Engineering (Autonomous), affiliated to JNTUH,
+                      Telangana, India • CGPA: 5.98/10 | Classification: Second Class.
                     </li>
                   </ul>
                 </div>
+
                 <div>
                   <div className="font-bold uppercase tracking-wider text-[#ff576a]">
-                    Projects &amp; Publication
+                    Publications
                   </div>
                   <p className="mt-1">
-                    AQLYNTOR v12.0, AEGIS 3.0, Zepto Support Assistant, EcoTwin AI, and IJERST
-                    published paper <em>&ldquo;Sentimental Analysis App with MLOps&rdquo;</em>{" "}
-                    (Oct 2026).
+                    Gajula Deepak and Dr. B. Pannalal (2026).{" "}
+                    <strong className="text-white">
+                      &ldquo;Sentimental Analysis App with MLOps.&rdquo;
+                    </strong>{" "}
+                    International Journal of Engineering Research and Science &amp; Technology, Vol.
+                    22, Issue 4(1), pp. 86–92. ISSN: 2319-5991. Published: 14 October 2026. Text
+                    sentiment classification using TextBlob polarity estimation, FastAPI request
+                    handling, and a web interface built with HTML, CSS, and JavaScript returning
+                    positive, negative, or neutral classifications and a polarity score.
                   </p>
                 </div>
+
+                <div>
+                  <div className="font-bold uppercase tracking-wider text-[#ff576a]">Experience</div>
+                  <ul className="mt-1.5 space-y-2.5">
+                    <li>
+                      <div className="font-semibold text-white">
+                        Data Science and AI Intern — ConglomerateIT Services Pvt. Ltd., Hyderabad,
+                        India (8 March 2026 – 8 September 2026)
+                      </div>
+                      <p className="mt-0.5">
+                        Processed data using Python as part of assigned data science and
+                        machine-learning activities; applied machine-learning fundamentals and
+                        reviewed model outputs for relevance to project requirements; practised
+                        data-preparation methods and explored NLP, sentiment analysis, and
+                        AI-enabled application workflows.
+                      </p>
+                    </li>
+                    <li>
+                      <div className="font-semibold text-white">
+                        Cloud Engineer Intern — Rejolt EdTech Private Limited, Hyderabad, India
+                        (September 2025 – November 2025)
+                      </div>
+                      <p className="mt-0.5">
+                        Contributed Python backend components and request-processing functionality to a
+                        sentiment-analysis application; integrated TextBlob with FastAPI endpoints to
+                        estimate sentiment polarity from user-submitted text; created browser-facing
+                        components with HTML, CSS, and JavaScript and explored Docker packaging and
+                        cloud-oriented development practices.
+                      </p>
+                    </li>
+                  </ul>
+                </div>
+
+                <div>
+                  <div className="font-bold uppercase tracking-wider text-[#ff576a]">
+                    Selected Research, Technical &amp; Additional Projects
+                  </div>
+                  <ul className="mt-1.5 space-y-2">
+                    <li>
+                      <strong className="text-white">
+                        AEGIS 3.0 Citizen-Centred AI Research and Evaluation Platform (GitHub:
+                        AEGIS):
+                      </strong>{" "}
+                      Four documented workbench areas—SHIELD Lab, Companion Lab, Memory &amp; Control,
+                      and Governance Hub—covering study framing, behavioural observation, interaction
+                      state, consent, policy boundaries, and auditability; Northumbria-focused study
+                      protocol and readiness checklist; Python/FastAPI and SQLite backend,
+                      Next.js/TypeScript frontend, and automated verification workflow (independent
+                      research preparation, not a claim of university approval or affiliation).
+                    </li>
+                    <li>
+                      <strong className="text-white">
+                        AQLYNTOR AI Agent Governance and Security Framework (GitHub: AQLYNTOR):
+                      </strong>{" "}
+                      Examining policy enforcement, permission controls, and security boundaries for
+                      autonomous AI-agent workflows; modules involving RBAC, RAG guardrails, audit
+                      logging, monitoring, security inspection, and deployment concepts (evolving
+                      independent engineering project; advanced capabilities described in the
+                      repository are project claims rather than independently validated production
+                      outcomes).
+                    </li>
+                    <li>
+                      <strong className="text-white">
+                        Sentiment Analysis App with MLOps (M.Tech Major Project):
+                      </strong>{" "}
+                      Python application using TextBlob polarity and subjectivity estimates for
+                      positive, negative, and neutral classification; FastAPI REST functionality,
+                      HTML/CSS/JS browser interface, JSON I/O, Swagger documentation, and Docker
+                      packaging; deployed on Render with a GitHub Actions workflow configured for
+                      Google Cloud Run (Cloud Run automation not yet verified).
+                    </li>
+                    <li>
+                      <strong className="text-white">
+                        Zepto Support Assistant (Retrieval-Augmented Generation, GitHub: Zepto):
+                      </strong>{" "}
+                      Policy-focused support-assistant workflow retrieving information about delivery,
+                      cancellation, and refund procedures using Python, FastAPI, LangGraph, and
+                      ChromaDB.
+                    </li>
+                    <li>
+                      <strong className="text-white">
+                        REVORA Fitness and Nutrition Dashboard (Private GitHub repository):
+                      </strong>{" "}
+                      Web-based fitness and nutrition dashboard for client profiles, body
+                      measurements, fitness goals, and nutrition planning with Firebase-related
+                      application configuration.
+                    </li>
+                    <li>
+                      <strong className="text-white">
+                        Hospital AR Navigation System (GitHub: Hospital AR):
+                      </strong>{" "}
+                      Academic web prototype exploring augmented-reality concepts for indoor
+                      hospital navigation and location guidance.
+                    </li>
+                  </ul>
+                </div>
+
+                <div>
+                  <div className="font-bold uppercase tracking-wider text-[#ff576a]">
+                    Technical Skills, Coursework &amp; Additional Work
+                  </div>
+                  <p className="mt-1">
+                    <strong className="text-white">Programming:</strong> Python, SQL, JavaScript,
+                    HTML, CSS.
+                  </p>
+                  <p className="mt-0.5">
+                    <strong className="text-white">AI &amp; Machine Learning:</strong> Machine-learning
+                    fundamentals, deep-learning fundamentals, natural language processing, sentiment
+                    analysis, TextBlob.
+                  </p>
+                  <p className="mt-0.5">
+                    <strong className="text-white">AI Application Development:</strong> FastAPI, REST
+                    APIs, retrieval-augmented generation (RAG), LangGraph, ChromaDB.
+                  </p>
+                  <p className="mt-0.5">
+                    <strong className="text-white">Cloud &amp; Dev Tools:</strong> Oracle Cloud
+                    Infrastructure (OCI), Docker, Git, GitHub, Firebase.{" "}
+                    <strong className="text-white">Research:</strong> Technical documentation,
+                    literature review, research writing, experimental analysis.
+                  </p>
+                  <p className="mt-0.5">
+                    <strong className="text-white">Relevant Coursework:</strong> Applied Machine
+                    Learning; Deep Learning Techniques; Deep Neural Network Architecture; Text Mining
+                    and Natural Language Processing; Statistical Methods; Research Methodology;
+                    Numerical and Optimization Techniques; Advanced Data Structures and Algorithms;
+                    Artificial and Computational Intelligence; Cloud Computing; DevOps; Network
+                    Security; Cyber Security.
+                  </p>
+                  <p className="mt-0.5">
+                    <strong className="text-white">Additional Technical Work:</strong> Academic and
+                    independent practice involving object recognition, image-processing techniques,
+                    morphological image processing, and CT/MRI-related simulation concepts.
+                  </p>
+                </div>
+
+                <div>
+                  <div className="font-bold uppercase tracking-wider text-[#ff576a]">
+                    Certifications, Development &amp; Languages
+                  </div>
+                  <ul className="mt-1 list-disc space-y-1 pl-4">
+                    <li>
+                      Oracle Cloud Infrastructure 2025 Generative AI Professional 72% (1Z0-1127-25);
+                      Oracle AI Vector Search Professional 74% (1Z0-184-25); Oracle Cloud
+                      Infrastructure 2025 AI Foundations Associate 83% (1Z0-1122-25; Credential:
+                      OC7442188).
+                    </li>
+                    <li>
+                      Deloitte Australia Data Analytics Job Simulation — Forage, October 2025;
+                      Microsoft Office Specialist Associate — Word, Excel, and PowerPoint (Office
+                      2019).
+                    </li>
+                    <li>
+                      University of Washington / Coursera: Introduction to Public Speaking (96%);
+                      Speaking to Persuade (92%); Speaking to Inspire (85.22%); Speaking to Inform
+                      (79.89%).
+                    </li>
+                    <li>
+                      <strong className="text-white">Languages:</strong> Telugu (Mother tongue) |
+                      Hindi (Good working proficiency) | English (Proficient; medium of instruction
+                      throughout education).
+                    </li>
+                  </ul>
+                </div>
               </div>
-              <div className="mt-6 flex gap-3">
+
+              <div className="mt-6 flex flex-wrap gap-3 border-t border-white/10 pt-4">
                 <button
                   onClick={() => window.print()}
                   className="rounded bg-white px-4 py-2 text-xs font-bold text-black hover:bg-zinc-200"
@@ -809,3 +1020,5 @@ export default function App() {
     </div>
   );
 }
+
+
