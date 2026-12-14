@@ -21,28 +21,31 @@ interface IntroSlide {
   metric: string;
 }
 
-const PORTRAIT_URL = "/Deepak_Reddy_Professional_Portrait_2026_optimized_950.png";
+const PORTRAIT_SOURCES = [
+  "/Deepak_Reddy_Professional_Portrait_2026_optimized_950.png",
+  "/deepak-portrait.jpg",
+];
 
 const INTRO_SLIDES: IntroSlide[] = [
   {
     label: "ACT I • THE ORIGIN",
     headline: "GAJULA DEEPAK — THE SERIES",
     caption:
-      "A high-stakes engineering journey pushing the boundaries of trustworthy AI, RAG pipelines, agentic systems, and cloud infrastructure from Hyderabad, India.",
+      "AI/ML Researcher, Python Developer & Backend Engineer from Narayanpet & Hyderabad, Telangana, India. Exploring RAG, AI-agent governance, and human-centred AI.",
     metric: "2026 • Ultra 4K • 99% Match",
   },
   {
     label: "ACT II • INTERNSHIPS & EXPERIENCE",
     headline: "DATA SCIENCE, AI & CLOUD ENGINEERING",
     caption:
-      "Data Science & AI internship at ConglomerateIT Services (8 Mar – 8 Sep 2026) and Cloud Engineer internship at Rejolt EdTech (Sep – Nov 2025).",
-    metric: "FastAPI • Pipelines • Validation",
+      "Data Science & AI Intern at ConglomerateIT Services (8 Mar 2026 – 8 Sep 2026) and Cloud Engineer Intern at Rejolt EdTech (Sep 2025 – Nov 2025).",
+    metric: "Python • FastAPI • NLP • TextBlob",
   },
   {
-    label: "ACT III • FLAGSHIP BUILDS & RESEARCH",
-    headline: "AQLYNTOR • AEGIS 3.0 • RAG & MLOPS",
+    label: "ACT III • RESEARCH, BUILDS & CREDENTIALS",
+    headline: "AEGIS 3.0 • AQLYNTOR • IJERST 2026",
     caption:
-      "AI agent governance & security framework, research & evaluation workbench, policy-grounded RAG assistant, and IJERST Oct 2026 publication.",
+      "M.Tech CSE (AI & ML) at Aurora Higher Education & Research Academy (85% aggregate), IJERST Oct 2026 publication, and Oracle Cloud AI & Vector Search certifications.",
     metric: "Oracle Certified • M.Tech CSE",
   },
 ];
@@ -54,13 +57,13 @@ const EPISODES: Episode[] = [
     subtitle: "AI Agent Governance & Security Framework",
     match: "98% Match",
     badge: "Top Pick",
-    stack: ["FastAPI", "RAG", "Docker", "Prometheus", "GitHub Actions"],
+    stack: ["FastAPI", "RAG", "Docker", "RBAC & Guardrails"],
     summary:
-      "Independent engineering project examining policy enforcement, permission controls, RBAC, RAG guardrails, audit logging, monitoring, and security boundaries for autonomous AI-agent workflows.",
+      "Evolving independent engineering project examining policy enforcement, permission controls, and security boundaries for autonomous AI-agent workflows.",
     highlights: [
-      "Policy enforcement, permission controls & RBAC concepts for autonomous agents",
-      "RAG guardrails, audit logging, monitoring & security inspection modules",
-      "Documented as an evolving engineering framework (claims subject to ongoing validation)",
+      "Documented modules covering RBAC, RAG guardrails, audit logging, monitoring & security inspection",
+      "Explores policy boundaries & permission controls for autonomous AI-agent workflows",
+      "Independent engineering project; advanced repository claims are not presented as validated production outcomes",
     ],
     githubUrl: "https://github.com/DeepakGIT-CYBER",
     thumbnail:
@@ -69,16 +72,16 @@ const EPISODES: Episode[] = [
   {
     code: "S01:E02",
     title: "AEGIS 3.0",
-    subtitle: "Citizen-Centred AI Research & Evaluation Platform",
+    subtitle: "Citizen-Centred AI Research Platform",
     match: "97% Match",
     badge: "Watch Now",
-    stack: ["Python", "FastAPI", "SQLite", "Next.js", "TypeScript"],
+    stack: ["Python", "FastAPI", "SQLite", "Next.js / TS"],
     summary:
-      "Research workbench structured around four areas—SHIELD Lab, Companion Lab, Memory & Control, and Governance Hub—examining how adults understand, challenge, correct, and govern AI-companion interactions.",
+      "Research workbench examining how adults understand, challenge, correct, and govern problematic or over-reliant AI-companion interactions.",
     highlights: [
-      "SHIELD Lab, Companion Lab, Memory & Control, and Governance Hub modules",
-      "Study framing, behavioural observation, consent, policy boundaries & auditability",
-      "Python/FastAPI & SQLite backend with Next.js/TypeScript frontend (independent prep)",
+      "Four documented workbench areas: SHIELD Lab, Companion Lab, Memory & Control, and Governance Hub",
+      "Covers study framing, behavioural observation, interaction state, consent, policy boundaries & auditability",
+      "Python/FastAPI & SQLite backend, Next.js/TypeScript frontend & automated verification (independent prep)",
     ],
     githubUrl: "https://github.com/DeepakGIT-CYBER",
     thumbnail:
@@ -92,29 +95,29 @@ const EPISODES: Episode[] = [
     badge: "Top Pick",
     stack: ["Python", "FastAPI", "LangGraph", "ChromaDB"],
     summary:
-      "Policy-focused retrieval-augmented generation workflow retrieving information about delivery, cancellation, and refund procedures.",
+      "Policy-focused retrieval-augmented generation workflow that retrieves information about delivery, cancellation, and refund procedures.",
     highlights: [
-      "ChromaDB vector retrieval grounded in support policy documents",
-      "LangGraph agentic routing & multi-step execution",
-      "FastAPI backend for policy-grounded support answers",
+      "Grounded retrieval over delivery, cancellation, and refund policy procedures",
+      "Built with Python, FastAPI, LangGraph, and ChromaDB",
+      "Designed for accurate, policy-aligned support responses",
     ],
-    githubUrl: "https://github.com/DeepakGIT-CYBER/zepto-capstone",
+    githubUrl: "https://github.com/DeepakGIT-CYBER",
     thumbnail:
       "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=900&q=80",
   },
   {
     code: "S01:E04",
     title: "REVORA & Hospital AR",
-    subtitle: "Fitness Dashboard & Indoor AR Navigation",
+    subtitle: "Fitness Dashboard & Indoor AR Prototype",
     match: "95% Match",
     badge: "Portfolio",
     stack: ["Web & AR", "Firebase", "Python", "UI Systems"],
     summary:
-      "Includes REVORA Fitness and Nutrition Dashboard (client profiles, body measurements, nutrition planning, Firebase config — private repo) and Hospital AR Navigation System (indoor hospital navigation prototype).",
+      "REVORA Fitness and Nutrition Dashboard (client profiles, body measurements, goals, nutrition planning, Firebase config — private repo) and Hospital AR Navigation System (indoor hospital navigation prototype).",
     highlights: [
-      "REVORA: Fitness & nutrition tracking with client profiles and goals",
-      "Hospital AR: Academic web prototype for indoor hospital wayfinding",
-      "Additional exploration in image processing & CT/MRI simulation concepts",
+      "REVORA: Web-based fitness & nutrition dashboard (private GitHub repository)",
+      "Hospital AR Navigation System: Academic web prototype for indoor hospital wayfinding",
+      "Additional work in object recognition, image processing & CT/MRI-related simulation concepts",
     ],
     githubUrl: "https://github.com/DeepakGIT-CYBER",
     thumbnail:
@@ -123,18 +126,18 @@ const EPISODES: Episode[] = [
   {
     code: "S01:E05",
     title: "Sentiment Analysis MLOps",
-    subtitle: "IJERST Published Paper & M.Tech Major Project",
+    subtitle: "IJERST Published Paper & M.Tech Project",
     match: "96% Match",
     badge: "IJERST 2026",
-    stack: ["Python", "FastAPI", "TextBlob", "Docker", "HTML/CSS/JS"],
+    stack: ["Python", "FastAPI", "TextBlob", "Docker"],
     summary:
-      "Published in IJERST (Vol. 22, Issue 4(1), pp. 86–92, Oct 14, 2026) with Dr. B. Pannalal. TextBlob polarity/subjectivity classification into positive, negative, or neutral via FastAPI REST endpoints and web UI.",
+      "Published in IJERST (Vol. 22, Issue 4(1), pp. 86–92, Oct 14, 2026) with Dr. B. Pannalal. Classifies text into positive, negative, or neutral with polarity score via FastAPI and HTML/CSS/JS UI.",
     highlights: [
-      "Published in IJERST (ISSN: 2319-5991, Vol. 22, Issue 4(1), Oct 14, 2026)",
-      "FastAPI REST API, Swagger docs, JSON I/O, HTML/CSS/JS UI & Docker packaging",
-      "Deployed on Render; GitHub Actions Cloud Run workflow configured",
+      "Published 14 Oct 2026 in IJERST (ISSN: 2319-5991, Vol. 22, Issue 4(1), pp. 86–92)",
+      "TextBlob polarity & subjectivity, FastAPI REST API, JSON I/O, Swagger docs & Docker packaging",
+      "Deployed on Render; GitHub Actions workflow configured for Google Cloud Run (unverified)",
     ],
-    githubUrl: "https://github.com/DeepakGIT-CYBER/sentiment-mlops",
+    githubUrl: "https://github.com/DeepakGIT-CYBER",
     thumbnail:
       "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
   },
@@ -147,7 +150,7 @@ const EXPERIENCE = [
     org: "ConglomerateIT Services Pvt. Ltd., Hyderabad, India",
     period: "8 March 2026 – 8 September 2026",
     details:
-      "Processed data using Python, applied ML fundamentals, reviewed model outputs, and explored NLP, sentiment analysis, and AI-enabled application workflows.",
+      "Processed data using Python, applied ML fundamentals, reviewed model outputs for relevance, and practised data preparation, NLP, sentiment analysis, and AI application workflows.",
   },
   {
     season: "SEASON 02",
@@ -155,7 +158,7 @@ const EXPERIENCE = [
     org: "Rejolt EdTech Private Limited, Hyderabad, India",
     period: "September 2025 – November 2025",
     details:
-      "Built Python backend request-processing components, integrated TextBlob with FastAPI endpoints, created HTML/CSS/JS UI components, and explored Docker packaging.",
+      "Built Python backend request-processing components, integrated TextBlob with FastAPI endpoints for sentiment polarity, created HTML/CSS/JS UI components, and explored Docker & cloud development.",
   },
   {
     season: "SEASON 01",
@@ -234,8 +237,8 @@ const CREDENTIALS = [
   },
   {
     title: "Deloitte Australia Data Analytics Job Simulation",
-    issuer: "Forage • Completed Oct 2025",
-    meta: "Job Simulation",
+    issuer: "Forage • October 2025",
+    meta: "Simulation",
   },
   {
     title: "Microsoft Office Specialist Associate (Office 2019)",
@@ -255,7 +258,7 @@ export default function App() {
   const [introIndex, setIntroIndex] = useState(0);
   const [introPaused, setIntroPaused] = useState(false);
   const [resumeOpen, setResumeOpen] = useState(false);
-  const [portraitFailed, setPortraitFailed] = useState(false);
+  const [portraitIdx, setPortraitIdx] = useState(0);
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
@@ -290,6 +293,7 @@ export default function App() {
   };
 
   const slide = INTRO_SLIDES[introIndex];
+  const currentPortraitSrc = PORTRAIT_SOURCES[portraitIdx] ?? null;
 
   return (
     <div
@@ -381,8 +385,8 @@ export default function App() {
 
             <p className="max-w-2xl text-sm leading-relaxed text-zinc-200 sm:text-base">
               Computer Science postgraduate specialising in Artificial Intelligence and Machine
-              Learning, with experience in Python, NLP, sentiment analysis, FastAPI, RAG, and
-              AI-agent governance. Narayanpet &amp; Hyderabad, Telangana, India.
+              Learning, with internship and project experience in Python, NLP, sentiment analysis,
+              FastAPI, RAG, and AI-agent governance. Narayanpet &amp; Hyderabad, Telangana, India.
             </p>
 
             <div className="flex flex-wrap items-center gap-3 pt-2">
@@ -421,17 +425,19 @@ export default function App() {
           {/* Right Portrait */}
           <div className="lg:col-span-5">
             <div className="overflow-hidden rounded-2xl border border-white/15 bg-[#121218] shadow-2xl">
-              {!portraitFailed ? (
+              {currentPortraitSrc ? (
                 <img
-                  src={PORTRAIT_URL}
+                  src={currentPortraitSrc}
                   alt="Gajula Deepak"
-                  onError={() => setPortraitFailed(true)}
+                  onError={() => setPortraitIdx((i) => i + 1)}
                   className="aspect-[4/4.1] w-full object-cover object-top"
                 />
               ) : (
                 <div className="flex aspect-[4/4.1] w-full flex-col items-center justify-center bg-gradient-to-b from-[#2f080f] to-[#111117] p-6 text-center">
                   <div className="font-display text-4xl text-white">GAJULA DEEPAK</div>
-                  <p className="mt-2 text-xs text-zinc-400">Portrait image fallback view.</p>
+                  <p className="mt-2 text-xs text-zinc-300">
+                    AI/ML Researcher • Python Developer • Backend Engineering
+                  </p>
                 </div>
               )}
               <div className="flex items-center justify-between border-t border-white/10 bg-black/75 px-4 py-2.5 text-xs text-zinc-300">
@@ -1020,5 +1026,3 @@ export default function App() {
     </div>
   );
 }
-
-
