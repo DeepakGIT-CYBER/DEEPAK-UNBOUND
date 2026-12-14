@@ -11,7 +11,7 @@ interface Episode {
   summary: string;
   highlights: string[];
   githubUrl: string;
-  artType: "aqlyntor" | "aegis" | "zepto" | "revora" | "mlops";
+  artType: "aqlyntor" | "aegis" | "zepto" | "ecotwin" | "mlops";
 }
 
 interface IntroSlide {
@@ -55,12 +55,12 @@ const EPISODES: Episode[] = [
   {
     code: "S01:E01",
     title: "AQLYNTOR v12.0",
-    subtitle: "AI Agent Governance & Security Framework",
+    subtitle: "AI Security Gateway & PII Governance • RAG, FastAPI, Docker • 98% Match",
     match: "98% Match",
-    badge: "Top Pick",
+    badge: "98% Match",
     stack: ["FastAPI", "RAG", "Docker", "RBAC & Guardrails"],
     summary:
-      "Evolving independent engineering project examining policy enforcement, permission controls, and security boundaries for autonomous AI-agent workflows.",
+      "Evolving independent engineering project examining policy enforcement, permission controls, PII governance, and security boundaries for autonomous AI-agent workflows.",
     highlights: [
       "Documented modules covering RBAC, RAG guardrails, audit logging, monitoring & security inspection",
       "Explores policy boundaries & permission controls for autonomous AI-agent workflows",
@@ -72,7 +72,7 @@ const EPISODES: Episode[] = [
   {
     code: "S01:E02",
     title: "AEGIS 3.0",
-    subtitle: "Citizen-Centred AI Research Platform",
+    subtitle: "AI Research & Evaluation Workbench • LangGraph, Ollama • Watch Now",
     match: "97% Match",
     badge: "Watch Now",
     stack: ["Python", "FastAPI", "SQLite", "Next.js / TS"],
@@ -89,7 +89,7 @@ const EPISODES: Episode[] = [
   {
     code: "S01:E03",
     title: "Zepto Support Assistant",
-    subtitle: "Context-Grounded RAG Agent",
+    subtitle: "Context-Grounded RAG Agent • LangGraph, ChromaDB • Top Pick",
     match: "96% Match",
     badge: "Top Pick",
     stack: ["Python", "FastAPI", "LangGraph", "ChromaDB"],
@@ -105,25 +105,25 @@ const EPISODES: Episode[] = [
   },
   {
     code: "S01:E04",
-    title: "REVORA & Hospital AR",
-    subtitle: "Fitness Dashboard & Indoor AR Prototype",
+    title: "EcoTwin AI & REVORA",
+    subtitle: "Multi-Agent Urban Digital Twin & Web Systems • Python, Smart-City Risk",
     match: "95% Match",
     badge: "Portfolio",
-    stack: ["Web & AR", "Firebase", "Python", "UI Systems"],
+    stack: ["Python", "Multi-Agent", "Firebase", "Web & AR"],
     summary:
-      "REVORA Fitness and Nutrition Dashboard (client profiles, body measurements, goals, nutrition planning, Firebase config — private repo) and Hospital AR Navigation System (indoor hospital navigation prototype).",
+      "Multi-agent digital twin & smart-city risk concepts alongside REVORA Fitness & Nutrition Dashboard (private repo) and Hospital AR Navigation prototype.",
     highlights: [
-      "REVORA: Web-based fitness & nutrition dashboard (private GitHub repository)",
+      "Multi-agent simulation & urban risk concepts paired with REVORA fitness/nutrition dashboard",
       "Hospital AR Navigation System: Academic web prototype for indoor hospital wayfinding",
       "Additional work in object recognition, image processing & CT/MRI-related simulation concepts",
     ],
     githubUrl: "https://github.com/DeepakGIT-CYBER",
-    artType: "revora",
+    artType: "ecotwin",
   },
   {
     code: "S01:E05",
     title: "Sentiment Analysis MLOps",
-    subtitle: "IJERST Published Paper & M.Tech Project",
+    subtitle: "Production Sentiment App • Peer-Reviewed IJERST 2026",
     match: "96% Match",
     badge: "IJERST 2026",
     stack: ["Python", "FastAPI", "TextBlob", "Docker"],
@@ -254,19 +254,16 @@ function EpisodeArtwork({ type }: { type: Episode["artType"] }) {
       <svg viewBox="0 0 320 180" className="h-full w-full" aria-hidden="true">
         <defs>
           <linearGradient id="aqBg" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stopColor="#1d0b18" />
+            <stop offset="0%" stopColor="#1e0b19" />
             <stop offset="100%" stopColor="#090c1a" />
           </linearGradient>
         </defs>
         <rect width="320" height="180" fill="url(#aqBg)" />
-        <circle cx="160" cy="90" r="56" fill="#e5132b" opacity="0.14" />
-        <circle cx="160" cy="90" r="38" stroke="#ff576a" strokeWidth="1.5" strokeDasharray="4 3" fill="none" />
-        <rect x="138" y="84" width="44" height="32" rx="6" fill="#171929" stroke="#ff576a" strokeWidth="2" />
-        <path d="M147 84V74a13 13 0 0 1 26 0v10" stroke="#f4f1ec" strokeWidth="2.2" fill="none" />
-        <circle cx="160" cy="100" r="4.5" fill="#ff576a" />
-        <text x="18" y="162" fill="#d4d4d8" fontSize="11" fontFamily="monospace">
-          POLICY • RBAC • RAG GUARDRAILS
-        </text>
+        <circle cx="160" cy="86" r="54" fill="#e5132b" opacity="0.18" />
+        <circle cx="160" cy="86" r="36" stroke="#ff576a" strokeWidth="1.5" strokeDasharray="4 3" fill="none" />
+        <rect x="139" y="80" width="42" height="30" rx="6" fill="#171929" stroke="#ff576a" strokeWidth="2" />
+        <path d="M148 80V70a12 12 0 0 1 24 0v10" stroke="#f4f1ec" strokeWidth="2.2" fill="none" />
+        <circle cx="160" cy="95" r="4" fill="#ff576a" />
       </svg>
     );
   }
@@ -281,16 +278,16 @@ function EpisodeArtwork({ type }: { type: Episode["artType"] }) {
           </linearGradient>
         </defs>
         <rect width="320" height="180" fill="url(#aeBg)" />
-        <rect x="24" y="26" width="272" height="128" rx="10" fill="#101522" stroke="#38bdf8" strokeOpacity="0.45" />
-        <rect x="38" y="42" width="110" height="16" rx="4" fill="#1e293b" />
-        <rect x="38" y="68" width="150" height="10" rx="3" fill="#334155" />
+        <rect x="26" y="24" width="268" height="132" rx="10" fill="#101522" stroke="#38bdf8" strokeOpacity="0.45" />
+        <rect x="42" y="42" width="106" height="14" rx="4" fill="#1e293b" />
+        <rect x="42" y="66" width="144" height="8" rx="3" fill="#334155" />
         <polyline
-          points="38,132 82,104 124,116 168,78 212,92 276,58"
+          points="42,134 86,104 128,116 172,76 216,90 276,56"
           fill="none"
           stroke="#38bdf8"
           strokeWidth="2.5"
         />
-        <circle cx="276" cy="58" r="4" fill="#34d399" />
+        <circle cx="276" cy="56" r="4.5" fill="#34d399" />
       </svg>
     );
   }
@@ -305,35 +302,33 @@ function EpisodeArtwork({ type }: { type: Episode["artType"] }) {
           </linearGradient>
         </defs>
         <rect width="320" height="180" fill="url(#zpBg)" />
-        <line x1="72" y1="90" x2="160" y2="54" stroke="#a855f7" strokeWidth="2" />
-        <line x1="72" y1="90" x2="160" y2="126" stroke="#a855f7" strokeWidth="2" />
-        <line x1="160" y1="54" x2="252" y2="90" stroke="#38bdf8" strokeWidth="2" />
-        <line x1="160" y1="126" x2="252" y2="90" stroke="#38bdf8" strokeWidth="2" />
-        <circle cx="72" cy="90" r="18" fill="#2e1065" stroke="#c084fc" strokeWidth="2" />
-        <circle cx="160" cy="54" r="14" fill="#1e1b4b" stroke="#818cf8" strokeWidth="2" />
-        <circle cx="160" cy="126" r="14" fill="#1e1b4b" stroke="#818cf8" strokeWidth="2" />
-        <circle cx="252" cy="90" r="18" fill="#082f49" stroke="#38bdf8" strokeWidth="2" />
+        <line x1="74" y1="90" x2="160" y2="52" stroke="#c084fc" strokeWidth="2" />
+        <line x1="74" y1="90" x2="160" y2="128" stroke="#c084fc" strokeWidth="2" />
+        <line x1="160" y1="52" x2="248" y2="90" stroke="#38bdf8" strokeWidth="2" />
+        <line x1="160" y1="128" x2="248" y2="90" stroke="#38bdf8" strokeWidth="2" />
+        <circle cx="74" cy="90" r="18" fill="#2e1065" stroke="#c084fc" strokeWidth="2" />
+        <circle cx="160" cy="52" r="13" fill="#1e1b4b" stroke="#818cf8" strokeWidth="2" />
+        <circle cx="160" cy="128" r="13" fill="#1e1b4b" stroke="#818cf8" strokeWidth="2" />
+        <circle cx="248" cy="90" r="18" fill="#082f49" stroke="#38bdf8" strokeWidth="2" />
       </svg>
     );
   }
 
-  if (type === "revora") {
+  if (type === "ecotwin") {
     return (
       <svg viewBox="0 0 320 180" className="h-full w-full" aria-hidden="true">
         <defs>
-          <linearGradient id="rvBg" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stopColor="#0b2324" />
-            <stop offset="100%" stopColor="#120d1d" />
+          <linearGradient id="ecBg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stopColor="#072428" />
+            <stop offset="100%" stopColor="#0d1324" />
           </linearGradient>
         </defs>
-        <rect width="320" height="180" fill="url(#rvBg)" />
-        <rect x="34" y="96" width="22" height="52" rx="3" fill="#14b8a6" fillOpacity="0.55" />
-        <rect x="66" y="74" width="22" height="74" rx="3" fill="#2dd4bf" fillOpacity="0.7" />
-        <rect x="98" y="54" width="22" height="94" rx="3" fill="#34d399" fillOpacity="0.85" />
-        <circle cx="222" cy="88" r="38" stroke="#2dd4bf" strokeWidth="2.5" strokeDasharray="165 40" fill="none" />
-        <text x="206" y="93" fill="#f4f1ec" fontSize="13" fontFamily="sans-serif" fontWeight="bold">
-          AR/UI
-        </text>
+        <rect width="320" height="180" fill="url(#ecBg)" />
+        <rect x="44" y="88" width="24" height="58" rx="3" fill="#0ea5e9" fillOpacity="0.45" />
+        <rect x="78" y="64" width="28" height="82" rx="3" fill="#14b8a6" fillOpacity="0.65" />
+        <rect x="116" y="48" width="24" height="98" rx="3" fill="#34d399" fillOpacity="0.8" />
+        <circle cx="224" cy="88" r="42" stroke="#2dd4bf" strokeWidth="2" strokeDasharray="6 4" fill="none" />
+        <circle cx="224" cy="88" r="14" fill="#14b8a6" fillOpacity="0.35" stroke="#5eead4" strokeWidth="1.5" />
       </svg>
     );
   }
@@ -348,9 +343,9 @@ function EpisodeArtwork({ type }: { type: Episode["artType"] }) {
       </defs>
       <rect width="320" height="180" fill="url(#mlBg)" />
       <rect x="28" y="34" width="128" height="112" rx="8" fill="#111827" stroke="#f43f5e" strokeOpacity="0.5" />
-      <rect x="42" y="52" width="76" height="8" rx="4" fill="#fb7185" />
-      <rect x="42" y="70" width="96" height="8" rx="4" fill="#34d399" />
-      <rect x="42" y="88" width="60" height="8" rx="4" fill="#94a3b8" />
+      <rect x="42" y="54" width="78" height="8" rx="4" fill="#fb7185" />
+      <rect x="42" y="72" width="98" height="8" rx="4" fill="#34d399" />
+      <rect x="42" y="90" width="62" height="8" rx="4" fill="#94a3b8" />
       <rect x="172" y="34" width="120" height="112" rx="8" fill="#111827" stroke="#34d399" strokeOpacity="0.45" />
       <text x="186" y="78" fill="#34d399" fontSize="16" fontFamily="monospace" fontWeight="bold">
         IJERST
@@ -377,7 +372,9 @@ export default function App() {
   const playCue = (freq: number) => {
     if (!soundEnabled) return;
     try {
-      const AudioCtx = window.AudioContext || (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext;
+      const AudioCtx =
+        window.AudioContext ||
+        (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext;
       if (!AudioCtx) return;
       if (!audioCtxRef.current) {
         audioCtxRef.current = new AudioCtx();
@@ -398,7 +395,7 @@ export default function App() {
       osc.start();
       osc.stop(ctx.currentTime + 0.46);
     } catch {
-      // Audio playback blocked or unavailable in environment
+      // Ignore audio errors if blocked by browser policy
     }
   };
 
@@ -469,7 +466,7 @@ export default function App() {
       className="min-h-screen bg-[#07070a] text-[#f4f1ec] selection:bg-[#e5132b] selection:text-white"
     >
       {/* Top Bar */}
-      <header className="sticky top-0 z-40 border-b border-white/10 bg-[#07070a]/95 backdrop-blur-md">
+      <header className="sticky top-0 z-40 border-b border-white/10 bg-[#08080c]/95 backdrop-blur-md">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-5 py-3">
           <div className="flex items-center gap-7">
             <a href="#top" className="flex flex-col leading-none">
@@ -519,48 +516,61 @@ export default function App() {
         </div>
       </header>
 
-      {/* Hero Billboard */}
-      <section className="relative overflow-hidden border-b border-white/10 bg-gradient-to-br from-[#3d060e] via-[#15080d] to-[#07070a]">
-        <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-8 px-5 py-10 lg:grid-cols-12 lg:py-14">
-          <div className="space-y-4 lg:col-span-7">
-            <div className="inline-flex items-center gap-2 rounded bg-[#e5132b]/20 px-3 py-1 text-xs font-bold tracking-wider text-[#ff576a] ring-1 ring-[#e5132b]/40">
+      {/* Seamless Crimson-to-Dark Hero Billboard (Image 2 Style) */}
+      <section className="relative overflow-hidden border-b border-white/10 bg-[radial-gradient(circle_at_72%_35%,rgba(128,18,32,0.52),rgba(22,8,12,0.92)_52%,#07070a_85%)]">
+        {/* Subtle Node & Code Grid Texture */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 opacity-20"
+          style={{
+            backgroundImage:
+              "radial-gradient(rgba(255,255,255,0.22) 1px, transparent 1px), linear-gradient(to right, rgba(255,255,255,0.04) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.04) 1px, transparent 1px)",
+            backgroundSize: "28px 28px, 84px 84px, 84px 84px",
+          }}
+        />
+
+        <div className="relative mx-auto grid max-w-7xl grid-cols-1 items-end gap-8 px-5 pt-8 pb-0 lg:grid-cols-12 lg:pt-10">
+          <div className="space-y-3.5 pb-8 lg:col-span-7 lg:pb-12">
+            <div className="inline-flex items-center gap-2 rounded bg-[#e5132b]/25 px-2.5 py-1 text-[11px] font-bold tracking-wider text-[#ff6b7b] ring-1 ring-[#e5132b]/40">
               <span className="inline-block h-4 w-4 rounded-sm bg-[#e5132b] text-center font-display text-sm leading-4 text-white">
-                D
+                N
               </span>
               TOP 1 DEVELOPER SERIES
             </div>
 
             <div>
-              <h1 className="font-display text-5xl leading-none tracking-wide text-white sm:text-7xl">
+              <h1 className="font-display text-5xl leading-[0.98] tracking-wide text-white sm:text-7xl">
                 GAJULA DEEPAK
               </h1>
-              <p className="font-display text-2xl tracking-[0.22em] text-[#e5132b] sm:text-3xl">
+              <p className="font-display text-xl tracking-[0.22em] text-[#e5132b] sm:text-2xl">
                 THE SERIES • DEEPAK: UNBOUND
               </p>
             </div>
 
-            <div className="flex flex-wrap items-center gap-2 text-xs font-medium text-zinc-300 sm:text-sm">
+            <div className="flex flex-wrap items-center gap-2 text-xs font-medium text-zinc-300">
               <span className="text-zinc-200">2026</span>
               <span>•</span>
-              <span>AI/ML Researcher</span>
+              <span>5 Seasons</span>
+              <span>•</span>
+              <span className="rounded border border-white/25 px-1.5 py-0.5 text-[10px] text-zinc-200">
+                Ultra 4K
+              </span>
               <span>•</span>
               <span className="font-semibold text-emerald-400">99% Match</span>
               <span>•</span>
-              <span>Python Developer</span>
-              <span>•</span>
-              <span>Backend &amp; OCI</span>
+              <span>AI &amp; ML Engineer • RAG &amp; Agentic Systems • Cloud (OCI)</span>
             </div>
 
-            <p className="max-w-2xl text-sm leading-relaxed text-zinc-200 sm:text-base">
+            <p className="max-w-xl text-xs leading-relaxed text-zinc-200 sm:text-sm">
               Computer Science postgraduate specialising in Artificial Intelligence and Machine
               Learning, with internship and project experience in Python, NLP, sentiment analysis,
               FastAPI, RAG, and AI-agent governance. Narayanpet &amp; Hyderabad, Telangana, India.
             </p>
 
-            <div className="flex flex-wrap items-center gap-3 pt-2">
+            <div className="flex flex-wrap items-center gap-2.5 pt-1">
               <button
                 onClick={openIntro}
-                className="inline-flex items-center gap-2 rounded bg-white px-5 py-2.5 text-sm font-bold text-[#07070a] transition hover:bg-zinc-200"
+                className="inline-flex items-center gap-2 rounded bg-white px-4 py-2 text-xs font-bold text-[#07070a] transition hover:bg-zinc-200 sm:text-sm"
               >
                 <span>▶</span>
                 <span>Play Intro</span>
@@ -568,7 +578,7 @@ export default function App() {
 
               <button
                 onClick={() => setResumeOpen(true)}
-                className="inline-flex items-center gap-2 rounded bg-zinc-800/90 px-5 py-2.5 text-sm font-semibold text-white ring-1 ring-white/20 transition hover:bg-zinc-700"
+                className="inline-flex items-center gap-2 rounded bg-zinc-900/90 px-4 py-2 text-xs font-semibold text-white ring-1 ring-white/25 transition hover:bg-zinc-800 sm:text-sm"
               >
                 <span>ⓘ</span>
                 <span>View Resume</span>
@@ -576,52 +586,50 @@ export default function App() {
 
               <a
                 href="#credentials"
-                className="rounded border border-white/15 bg-black/40 px-3.5 py-2 text-xs font-semibold text-zinc-200 hover:border-white/35"
+                className="rounded border border-white/15 bg-black/45 px-3 py-1.5 text-[11px] font-medium text-zinc-200 hover:border-white/35"
               >
-                Oracle Certified • GenAI &amp; Vector Search
+                <span className="font-semibold text-white">Oracle Certified</span> • GenAI &amp; Vector Search
               </a>
 
               <a
                 href="#experience"
-                className="rounded border border-white/15 bg-black/40 px-3.5 py-2 text-xs font-semibold text-zinc-200 hover:border-white/35"
+                className="rounded border border-white/15 bg-black/45 px-3 py-1.5 text-[11px] font-medium text-zinc-200 hover:border-white/35"
               >
-                M.Tech CSE (AI &amp; ML) • 85%
+                <span className="font-semibold text-white">M.Tech CSE</span> • AI &amp; ML (85%)
               </a>
             </div>
           </div>
 
-          {/* Right Portrait */}
-          <div className="lg:col-span-5">
-            <div className="overflow-hidden rounded-2xl border border-white/15 bg-[#121218] shadow-2xl">
+          {/* Blended Portrait on Right */}
+          <div className="relative flex justify-center lg:col-span-5 lg:justify-end">
+            <div className="relative w-full max-w-[390px] overflow-hidden">
               {currentPortraitSrc ? (
                 <img
                   src={currentPortraitSrc}
                   alt="Gajula Deepak"
                   onError={() => setPortraitIdx((i) => i + 1)}
-                  className="aspect-[4/4.1] w-full object-cover object-top"
+                  className="block max-h-[370px] w-full object-cover object-top"
                 />
               ) : (
-                <div className="flex aspect-[4/4.1] w-full flex-col items-center justify-center bg-gradient-to-b from-[#2f080f] to-[#111117] p-6 text-center">
+                <div className="flex h-[340px] w-full flex-col items-center justify-center bg-gradient-to-b from-[#2f080f] to-[#111117] p-6 text-center">
                   <div className="font-display text-4xl text-white">GAJULA DEEPAK</div>
                   <p className="mt-2 text-xs text-zinc-300">
                     AI/ML Researcher • Python Developer • Backend Engineering
                   </p>
                 </div>
               )}
-              <div className="flex items-center justify-between border-t border-white/10 bg-black/75 px-4 py-2.5 text-xs text-zinc-300">
-                <span>Gajula Deepak • Telangana, India</span>
-                <a href="mailto:deepakreddy162@gmail.com" className="text-[#ff576a] hover:underline">
-                  deepakreddy162@gmail.com
-                </a>
-              </div>
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#07070a] via-[#07070a]/55 to-transparent"
+              />
             </div>
           </div>
         </div>
       </section>
 
-      <main className="mx-auto max-w-7xl space-y-14 px-5 py-10">
-        {/* Continue Exploring — Graphic Episode Cards */}
-        <section id="episodes" className="space-y-4">
+      <main className="mx-auto max-w-7xl space-y-12 px-5 py-8">
+        {/* Continue Exploring — Episode Cards */}
+        <section id="episodes" className="space-y-3.5">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <h2 className="flex items-center gap-2 font-display text-2xl tracking-wide text-white sm:text-3xl">
               <span className="text-[#e5132b]">▶</span>
@@ -630,30 +638,28 @@ export default function App() {
             <span className="text-xs text-zinc-400">Click any card to inspect details</span>
           </div>
 
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
+          <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-5">
             {EPISODES.map((ep) => (
               <motion.button
                 key={ep.code}
-                whileHover={{ y: -4 }}
+                whileHover={{ y: -3 }}
                 onClick={() => setSelectedEpisode(ep)}
-                className="group flex flex-col overflow-hidden rounded-xl border border-white/10 bg-[#111117] text-left transition hover:border-[#e5132b]/70"
+                className="group flex flex-col overflow-hidden rounded-lg border border-white/10 bg-[#111117] text-left transition hover:border-[#e5132b]/70"
               >
                 <div className="relative aspect-video w-full overflow-hidden bg-zinc-900">
                   <div className="h-full w-full transition duration-300 group-hover:scale-105">
                     <EpisodeArtwork type={ep.artType} />
                   </div>
-                  <span className="absolute left-2 top-2 rounded bg-black/80 px-2 py-0.5 text-[10px] font-semibold text-zinc-200">
+                  <span className="absolute left-2 top-2 rounded bg-black/80 px-1.5 py-0.5 text-[10px] font-semibold text-zinc-200">
                     {ep.code}
                   </span>
                 </div>
 
-                <div className="flex flex-1 flex-col justify-between p-3.5">
+                <div className="flex flex-1 flex-col justify-between p-3">
                   <div>
-                    <h3 className="font-display text-lg tracking-wide text-white">{ep.title}</h3>
-                    <p className="mt-0.5 text-[11px] text-zinc-300">{ep.subtitle}</p>
-                    <p className="mt-1.5 text-[11px] text-zinc-400">
-                      {ep.stack.slice(0, 3).join(", ")} •{" "}
-                      <span className="font-semibold text-emerald-400">{ep.badge}</span>
+                    <h3 className="font-display text-base tracking-wide text-white">{ep.title}</h3>
+                    <p className="mt-0.5 text-[11px] leading-snug text-zinc-300">
+                      {ep.subtitle}
                     </p>
                   </div>
                 </div>
@@ -661,7 +667,7 @@ export default function App() {
             ))}
           </div>
 
-          <div className="rounded-lg border border-white/10 bg-[#111117]/80 px-4 py-2.5 text-xs text-zinc-300">
+          <div className="rounded-md border border-white/10 bg-[#111117]/80 px-4 py-2 text-xs text-zinc-300">
             <span className="font-bold text-[#ff576a]">Trending Now:</span> Python • FastAPI •
             LangGraph • ChromaDB • RAG • TextBlob • Oracle Cloud (OCI) • Docker • SQL
           </div>
@@ -758,7 +764,6 @@ export default function App() {
               onClick={(e) => e.stopPropagation()}
               className="w-full max-w-2xl overflow-hidden rounded-2xl border border-white/15 bg-gradient-to-b from-[#2c070f] to-[#111117] shadow-2xl"
             >
-              {/* Animated Reel Progress Bar */}
               <div className="h-1.5 w-full bg-white/10">
                 <div
                   className="h-full bg-[#e5132b] transition-[width] duration-75 ease-linear"
