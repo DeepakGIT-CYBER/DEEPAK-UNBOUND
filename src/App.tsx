@@ -1,8 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 
-type ViewingCut = "recruiter" | "systems" | "research";
-
 interface Episode {
   code: string;
   title: string;
@@ -25,79 +23,51 @@ interface IntroSlide {
 
 const PORTRAIT_URL = "/deepak-portrait.jpg";
 
-const VIEWING_CUTS: Record<
-  ViewingCut,
-  {
-    title: string;
-    subtitle: string;
-    focusBanner: string;
-  }
-> = {
-  recruiter: {
-    title: "Recruiter Cut",
-    subtitle: "Internships, core skills, flagship builds & direct contact",
-    focusBanner:
-      "Fast-track view: 6-month Data Science & AI internship (Apr–Sep 2026), Cloud Engineer internship, production Python/FastAPI/RAG/MLOps builds, and direct contact.",
-  },
-  systems: {
-    title: "AI & Systems Cut",
-    subtitle: "RAG, LangGraph, ChromaDB, Ollama, FastAPI & OCI MLOps",
-    focusBanner:
-      "Architecture view: PII-aware RAG security gateways (AQLYNTOR), multi-agent research workbenches (AEGIS 3.0), LangGraph + ChromaDB assistants, and containerized MLOps.",
-  },
-  research: {
-    title: "Research & Credentials Cut",
-    subtitle: "M.Tech CSE (AI & ML), IJERST paper & Oracle certifications",
-    focusBanner:
-      "Academic & verified view: M.Tech CSE (AI & ML) at Aurora Deemed to be University, peer-reviewed IJERST publication (Oct 2026), and Oracle Cloud AI/Vector Search credentials.",
-  },
-};
-
 const INTRO_SLIDES: IntroSlide[] = [
   {
     label: "ACT I • THE ORIGIN",
-    headline: "GAJULA DEEPAK — DEEPAK: UNBOUND",
+    headline: "GAJULA DEEPAK — THE SERIES",
     caption:
-      "AI & ML engineer and backend developer from Hyderabad building reliable RAG pipelines, governance gateways, and cloud-native ML systems.",
-    metric: "M.Tech CSE (AI & ML)",
+      "A high-stakes engineering journey pushing the boundaries of trustworthy AI, RAG pipelines, agentic systems, and cloud infrastructure from Hyderabad, India.",
+    metric: "2026 • Ultra 4K • 99% Match",
   },
   {
-    label: "ACT II • PRODUCTION & INTERNSHIPS",
-    headline: "MULTI-STAGE PIPELINES & FASTAPI SERVICES",
+    label: "ACT II • INTERNSHIPS & EXPERIENCE",
+    headline: "DATA SCIENCE, AI & CLOUD ENGINEERING",
     caption:
-      "6-month Data Science & AI internship at ConglomerateIT Services (Apr–Sep 2026) plus Cloud Engineer internship at Rejolt EdTech.",
-    metric: "6 Mos DS/AI Intern",
+      "6-month Data Science & AI internship at ConglomerateIT Services (Apr–Sep 2026) and Cloud Engineer internship at Rejolt EdTech (Sep–Nov 2025).",
+    metric: "FastAPI • Pipelines • Validation",
   },
   {
-    label: "ACT III • FLAGSHIP SERIES",
+    label: "ACT III • FLAGSHIP BUILDS & RESEARCH",
     headline: "AQLYNTOR • AEGIS 3.0 • RAG & MLOPS",
     caption:
-      "From PII masking and red-teaming sandboxes to LangGraph + ChromaDB support agents and peer-reviewed MLOps workflows.",
-    metric: "IJERST Oct 2026",
+      "PII-aware AI security gateway, research & evaluation workbench, policy-grounded RAG agents, multi-agent digital twin, and IJERST Oct 2026 paper.",
+    metric: "Oracle Certified • M.Tech CSE",
   },
 ];
 
 const EPISODES: Episode[] = [
   {
-    code: "S01 · E01",
+    code: "S01:E01",
     title: "AQLYNTOR v12.0",
     subtitle: "AI Security Gateway & PII Governance",
     match: "98% Match",
-    badge: "Featured",
+    badge: "Top Pick",
     stack: ["FastAPI", "RAG", "Docker", "Prometheus", "GitHub Actions"],
     summary:
       "Open-source AI security gateway and PII governance framework featuring RAG PII masking, automated red-teaming sandboxes, and Prometheus telemetry.",
     highlights: [
-      "Real-time PII detection and masking across RAG & LLM pipelines",
-      "Automated red-teaming sandboxes for adversarial & policy checks",
-      "Prometheus telemetry and automated CI/CD via GitHub Actions",
+      "Real-time PII masking & policy enforcement across RAG/LLM flows",
+      "Automated red-teaming sandboxes for security validation",
+      "Prometheus telemetry & automated CI/CD via GitHub Actions",
     ],
     githubUrl: "https://github.com/DeepakGIT-CYBER",
     thumbnail:
       "https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=900&q=80",
   },
   {
-    code: "S01 · E02",
+    code: "S01:E02",
     title: "AEGIS 3.0",
     subtitle: "AI Research & Evaluation Workbench",
     match: "97% Match",
@@ -106,53 +76,53 @@ const EPISODES: Episode[] = [
     summary:
       "Open-source AI research and evaluation workbench with SHIELD LAB, Companion Lab, Memory & Control, and Governance Hub modules.",
     highlights: [
-      "Modular evaluation workflows across SHIELD LAB & Companion Lab",
-      "Persistent memory & control inspection with SQLAlchemy and SQLite",
-      "Local model execution via Ollama with a Next.js & TypeScript interface",
+      "SHIELD LAB & Companion Lab evaluation workflows",
+      "Memory & Control inspection with SQLAlchemy & SQLite",
+      "Ollama local inference with Next.js & TypeScript UI",
     ],
     githubUrl: "https://github.com/DeepakGIT-CYBER",
     thumbnail:
       "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80",
   },
   {
-    code: "S01 · E03",
+    code: "S01:E03",
     title: "Zepto Support Assistant",
-    subtitle: "Policy-Grounded RAG Assistant",
+    subtitle: "Context-Grounded RAG Agent",
     match: "96% Match",
     badge: "Top Pick",
     stack: ["Python", "FastAPI", "LangGraph", "ChromaDB"],
     summary:
       "Policy-oriented retrieval-augmented generation assistant engineered for context-grounded support workflows.",
     highlights: [
-      "Policy-aware retrieval powered by ChromaDB vector search",
-      "Multi-step agent orchestration using LangGraph",
-      "FastAPI backend for structured, context-grounded responses",
+      "ChromaDB vector retrieval grounded in policy docs",
+      "LangGraph agentic routing & multi-step execution",
+      "FastAPI backend for reliable support responses",
     ],
     githubUrl: "https://github.com/DeepakGIT-CYBER/zepto-capstone",
     thumbnail:
       "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=900&q=80",
   },
   {
-    code: "S01 · E04",
+    code: "S01:E04",
     title: "EcoTwin AI",
-    subtitle: "Multi-Agent Smart City Digital Twin",
+    subtitle: "Multi-Agent Urban Digital Twin",
     match: "95% Match",
-    badge: "Series",
+    badge: "New",
     stack: ["Python", "Multi-Agent AI", "Data Pipelines"],
     summary:
       "Multi-agent digital twin framework for smart-city risk prediction and sustainable decision support.",
     highlights: [
-      "Coordinated multi-agent simulation for urban risk & sustainability",
-      "Structured data pipelines feeding scenario evaluations",
-      "Decision-support framework for city and infrastructure planning",
+      "Multi-agent simulation for urban risk & sustainability",
+      "Data pipelines for scenario modeling",
+      "Decision support for smart-city infrastructure",
     ],
     githubUrl: "https://github.com/DeepakGIT-CYBER",
     thumbnail:
       "https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=900&q=80",
   },
   {
-    code: "S01 · E05",
-    title: "Sentiment Analysis MLOps App",
+    code: "S01:E05",
+    title: "Sentiment Analysis MLOps",
     subtitle: "Peer-Reviewed Production Pipeline",
     match: "96% Match",
     badge: "IJERST 2026",
@@ -161,8 +131,8 @@ const EPISODES: Episode[] = [
       "Sentiment analysis web app and REST API with automated CI/CD workflows, published in IJERST (Vol. 22, Issue 4(1), Oct 2026).",
     highlights: [
       "Published in IJERST (Vol. 22, Issue 4(1), Oct 2026)",
-      "FastAPI REST endpoints, TextBlob classification & feedback UI",
-      "Containerized with Docker and automated via CI/CD workflows",
+      "FastAPI REST API, TextBlob classifier & web UI",
+      "Dockerized build & CI/CD pipeline",
     ],
     githubUrl: "https://github.com/DeepakGIT-CYBER/sentiment-mlops",
     thumbnail:
@@ -191,9 +161,9 @@ const EXPERIENCE = [
     season: "SEASON 01",
     role: "M.Tech CSE (AI & ML) & B.Tech EEE",
     org: "Aurora Deemed to be University & Vardhaman College of Engineering",
-    period: "AI/ML & Cloud Track",
+    period: "Postgraduate AI/ML & Engineering Track",
     details:
-      "Focused on machine learning, distributed systems, database optimization, and cloud infrastructure.",
+      "Focused on machine learning, RAG & agentic systems, distributed systems, and cloud infrastructure.",
   },
 ];
 
@@ -244,7 +214,7 @@ const CREDENTIALS = [
   {
     title: 'Published Author: "Sentimental Analysis App with MLOps"',
     issuer: "IJERST (Vol. 22, Issue 4(1), Oct 2026)",
-    meta: "Peer-Reviewed Research",
+    meta: "Peer-Reviewed Paper",
   },
   {
     title: "OCI 2025 Generative AI Professional",
@@ -279,7 +249,6 @@ const CREDENTIALS = [
 ];
 
 export default function App() {
-  const [viewingCut, setViewingCut] = useState<ViewingCut>("recruiter");
   const [selectedEpisode, setSelectedEpisode] = useState<Episode | null>(null);
   const [introOpen, setIntroOpen] = useState(false);
   const [introIndex, setIntroIndex] = useState(0);
@@ -319,98 +288,104 @@ export default function App() {
     setIntroOpen(true);
   };
 
-  const activeSlide = INTRO_SLIDES[introIndex];
+  const slide = INTRO_SLIDES[introIndex];
 
   return (
-    <div id="top" className="min-h-screen bg-[#07070a] text-[#f4f1ec] selection:bg-[#e5132b] selection:text-white">
+    <div
+      id="top"
+      className="min-h-screen bg-[#07070a] text-[#f4f1ec] selection:bg-[#e5132b] selection:text-white"
+    >
       {/* Top Bar */}
-      <header className="sticky top-0 z-40 border-b border-white/10 bg-[#07070a]/90 backdrop-blur-md">
-        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-5 py-3.5">
+      <header className="sticky top-0 z-40 border-b border-white/10 bg-[#07070a]/95 backdrop-blur-md">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-5 py-3">
           <div className="flex items-center gap-7">
             <a href="#top" className="flex flex-col leading-none">
               <span className="font-display text-2xl tracking-wider text-[#e5132b]">
-                DEEPAK: UNBOUND
+                DEEPAK
               </span>
-              <span className="text-[10px] font-semibold tracking-[0.22em] text-zinc-400">
-                GAJULA DEEPAK • SERIES
+              <span className="text-[10px] font-semibold tracking-[0.25em] text-zinc-400">
+                THE SERIES
               </span>
             </a>
 
-            <nav className="hidden items-center gap-5 text-sm text-zinc-300 md:flex">
-              <a href="#episodes" className="hover:text-white">
-                Episodes
+            <nav className="hidden items-center gap-5 text-xs font-medium text-zinc-300 md:flex lg:text-sm">
+              <a href="#top" className="font-semibold text-white hover:text-[#e5132b]">
+                Home
               </a>
-              <a href="#experience" className="hover:text-white">
-                Experience
+              <a href="#episodes" className="hover:text-white">
+                Episodes (Projects)
               </a>
               <a href="#stack" className="hover:text-white">
                 Tech Stack
               </a>
+              <a href="#experience" className="hover:text-white">
+                Experience
+              </a>
               <a href="#credentials" className="hover:text-white">
-                Credentials
+                Certifications
               </a>
             </nav>
           </div>
 
-          <div className="flex items-center gap-2.5">
+          <div className="flex items-center gap-3">
             <button
               onClick={() => setResumeOpen(true)}
-              className="rounded border border-white/20 bg-white/5 px-3 py-1.5 text-xs font-medium text-zinc-200 transition hover:border-white/40 hover:bg-white/10"
+              className="rounded border border-white/20 bg-white/5 px-3 py-1.5 text-xs font-medium text-zinc-200 hover:bg-white/10"
             >
-              View Resume
+              Resume
             </button>
-            <a
-              href="https://www.linkedin.com"
-              target="_blank"
-              rel="noreferrer"
-              className="rounded border border-white/20 bg-white/5 px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-white/15"
-            >
-              LinkedIn ↗
-            </a>
             <a
               href="https://github.com/DeepakGIT-CYBER"
               target="_blank"
               rel="noreferrer"
-              className="rounded bg-[#e5132b] px-3.5 py-1.5 text-xs font-semibold text-white transition hover:bg-[#c81025]"
+              className="rounded border border-white/25 bg-white/10 px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-white/20"
             >
-              GitHub ↗
+              GitHub Profile ↗
             </a>
           </div>
         </div>
       </header>
 
       {/* Hero Billboard */}
-      <section className="relative overflow-hidden border-b border-white/10 bg-gradient-to-br from-[#2d070d] via-[#0d0a0f] to-[#07070a]">
-        <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-5 py-12 lg:grid-cols-12 lg:py-16">
-          <div className="space-y-5 lg:col-span-7">
-            <div className="inline-flex items-center gap-2 rounded bg-[#e5132b]/15 px-3 py-1 text-xs font-bold tracking-wider text-[#ff4d61] ring-1 ring-[#e5132b]/40">
+      <section className="relative overflow-hidden border-b border-white/10 bg-gradient-to-br from-[#35070e] via-[#12090d] to-[#07070a]">
+        <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-8 px-5 py-10 lg:grid-cols-12 lg:py-14">
+          <div className="space-y-4 lg:col-span-7">
+            <div className="inline-flex items-center gap-2 rounded bg-[#e5132b]/20 px-3 py-1 text-xs font-bold tracking-wider text-[#ff576a] ring-1 ring-[#e5132b]/40">
               <span className="inline-block h-4 w-4 rounded-sm bg-[#e5132b] text-center font-display text-sm leading-4 text-white">
                 D
               </span>
-              FEATURED ORIGINAL • GAJULA DEEPAK
+              TOP 1 DEVELOPER SERIES
             </div>
 
             <div>
               <h1 className="font-display text-5xl leading-none tracking-wide text-white sm:text-7xl">
-                DEEPAK: UNBOUND
+                GAJULA DEEPAK
               </h1>
-              <p className="mt-2 text-sm font-semibold tracking-wide text-[#ff6b7b] sm:text-base">
-                AI &amp; ML Engineer • RAG &amp; Agentic Systems • Cloud &amp; Backend Developer
+              <p className="font-display text-2xl tracking-[0.22em] text-[#e5132b] sm:text-3xl">
+                THE SERIES • DEEPAK: UNBOUND
               </p>
             </div>
 
-            <p className="max-w-2xl text-sm leading-relaxed text-zinc-300 sm:text-base">
-              Postgraduate AI &amp; ML researcher and backend engineer building RAG pipelines,
-              AI governance gateways, multi-agent systems, and cloud-native ML workflows.
+            <div className="flex flex-wrap items-center gap-2 text-xs font-medium text-zinc-300 sm:text-sm">
+              <span className="text-zinc-200">2026</span>
+              <span>•</span>
+              <span>RAG &amp; Agentic AI</span>
+              <span>•</span>
+              <span className="font-semibold text-emerald-400">99% Match</span>
+              <span>•</span>
+              <span>AI &amp; ML Engineer</span>
+              <span>•</span>
+              <span>Cloud Infrastructure (OCI)</span>
+            </div>
+
+            <p className="max-w-2xl text-sm leading-relaxed text-zinc-200 sm:text-base">
+              A high-stakes engineering journey pushing the boundaries of trustworthy AI. From
+              PII-aware AI security gateways and multi-agent systems to RAG pipelines and MLOps
+              workflows. Hyderabad, Telangana, India.
             </p>
 
-            <p className="text-xs text-zinc-400 sm:text-sm">
-              M.Tech in Computer Science &amp; Engineering (AI &amp; ML) — Aurora Deemed to be
-              University, Hyderabad • Hyderabad, Telangana, India
-            </p>
-
-            {/* Primary Actions */}
-            <div className="flex flex-wrap items-center gap-3 pt-1">
+            {/* Play Intro & View Resume + Credential Badges */}
+            <div className="flex flex-wrap items-center gap-3 pt-2">
               <button
                 onClick={openIntro}
                 className="inline-flex items-center gap-2 rounded bg-white px-5 py-2.5 text-sm font-bold text-[#07070a] transition hover:bg-zinc-200"
@@ -421,22 +396,29 @@ export default function App() {
 
               <button
                 onClick={() => setResumeOpen(true)}
-                className="inline-flex items-center gap-2 rounded bg-zinc-800/90 px-5 py-2.5 text-sm font-semibold text-white ring-1 ring-white/15 transition hover:bg-zinc-700"
+                className="inline-flex items-center gap-2 rounded bg-zinc-800/90 px-5 py-2.5 text-sm font-semibold text-white ring-1 ring-white/20 transition hover:bg-zinc-700"
               >
                 <span>ⓘ</span>
                 <span>View Resume</span>
               </button>
 
               <a
-                href="mailto:deepakreddy162@gmail.com"
-                className="inline-flex items-center gap-2 rounded border border-white/15 px-4 py-2.5 text-xs font-medium text-zinc-200 transition hover:border-white/35 hover:text-white"
+                href="#credentials"
+                className="rounded border border-white/15 bg-black/40 px-3.5 py-2 text-xs font-semibold text-zinc-200 hover:border-white/35"
               >
-                ✉ deepakreddy162@gmail.com
+                Oracle Certified • GenAI &amp; Vector Search
+              </a>
+
+              <a
+                href="#experience"
+                className="rounded border border-white/15 bg-black/40 px-3.5 py-2 text-xs font-semibold text-zinc-200 hover:border-white/35"
+              >
+                M.Tech CSE (AI &amp; ML)
               </a>
             </div>
           </div>
 
-          {/* Right Portrait Panel */}
+          {/* Right Portrait */}
           <div className="lg:col-span-5">
             <div className="overflow-hidden rounded-2xl border border-white/15 bg-[#121218] shadow-2xl">
               {!portraitFailed ? (
@@ -444,80 +426,40 @@ export default function App() {
                   src={PORTRAIT_URL}
                   alt="Gajula Deepak"
                   onError={() => setPortraitFailed(true)}
-                  className="aspect-[4/4.2] w-full object-cover object-top"
+                  className="aspect-[4/4.1] w-full object-cover object-top"
                 />
               ) : (
-                <div className="flex aspect-[4/4.2] w-full flex-col items-center justify-center bg-gradient-to-b from-[#2b0910] to-[#111117] p-6 text-center">
+                <div className="flex aspect-[4/4.1] w-full flex-col items-center justify-center bg-gradient-to-b from-[#2f080f] to-[#111117] p-6 text-center">
                   <div className="font-display text-4xl text-white">GAJULA DEEPAK</div>
                   <p className="mt-2 text-xs text-zinc-400">
-                    Upload <code className="text-zinc-200">public/deepak-portrait.jpg</code> to
-                    display your portrait here.
+                    Add <code className="text-zinc-200">public/deepak-portrait.jpg</code> to show
+                    your photo here.
                   </p>
                 </div>
               )}
-              <div className="flex items-center justify-between border-t border-white/10 bg-black/75 px-4 py-3 text-xs text-zinc-300">
-                <span className="font-semibold text-white">Gajula Deepak</span>
-                <span className="text-emerald-400">99% Match • Hyderabad, India</span>
+              <div className="flex items-center justify-between border-t border-white/10 bg-black/75 px-4 py-2.5 text-xs text-zinc-300">
+                <span>Gajula Deepak • Hyderabad, India</span>
+                <a href="mailto:deepakreddy162@gmail.com" className="text-[#ff576a] hover:underline">
+                  deepakreddy162@gmail.com
+                </a>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <main className="mx-auto max-w-7xl space-y-16 px-5 py-12">
-        {/* Select Viewing Mode */}
-        <section className="space-y-4">
-          <div>
-            <p className="text-xs font-bold uppercase tracking-[0.2em] text-zinc-400">
-              Select Viewing Mode
-            </p>
-            <h2 className="font-display text-2xl text-white sm:text-3xl">
-              Tailor Your Session
+      <main className="mx-auto max-w-7xl space-y-14 px-5 py-10">
+        {/* Continue Exploring — Graphic Episode Cards */}
+        <section id="episodes" className="space-y-4">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h2 className="flex items-center gap-2 font-display text-2xl tracking-wide text-white sm:text-3xl">
+              <span className="text-[#e5132b]">▶</span>
+              <span>Continue Exploring (Flagship Projects — Season 1)</span>
             </h2>
+            <span className="text-xs text-zinc-400">Click any card to inspect details</span>
           </div>
 
-          <div className="grid grid-cols-1 gap-3 md:grid-cols-3">
-            {(Object.keys(VIEWING_CUTS) as ViewingCut[]).map((cutKey) => {
-              const cut = VIEWING_CUTS[cutKey];
-              const active = viewingCut === cutKey;
-              return (
-                <button
-                  key={cutKey}
-                  onClick={() => setViewingCut(cutKey)}
-                  className={`rounded-xl border p-4 text-left transition ${
-                    active
-                      ? "border-[#e5132b] bg-[#e5132b]/10 ring-1 ring-[#e5132b]/50"
-                      : "border-white/10 bg-[#111117] hover:border-white/25"
-                  }`}
-                >
-                  <div className="font-display text-xl text-white">{cut.title}</div>
-                  <div className="mt-1 text-xs text-zinc-400">{cut.subtitle}</div>
-                </button>
-              );
-            })}
-          </div>
-
-          <div className="rounded-xl border border-white/10 bg-[#111117]/90 px-4 py-3 text-xs leading-relaxed text-zinc-300">
-            <span className="mr-2 font-bold text-[#ff4d61]">ACTIVE CUT:</span>
-            {VIEWING_CUTS[viewingCut].focusBanner}
-          </div>
-        </section>
-
-        {/* Season 01 — Featured Builds */}
-        <section id="episodes" className="space-y-5">
-          <div className="flex flex-wrap items-end justify-between gap-2">
-            <div>
-              <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#e5132b]">
-                Season 01 • Featured Builds
-              </p>
-              <h2 className="font-display text-3xl text-white sm:text-4xl">
-                Episodes &amp; Flagship Systems
-              </h2>
-            </div>
-            <p className="text-xs text-zinc-400">Click any episode card for full details</p>
-          </div>
-
-          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
             {EPISODES.map((ep) => (
               <motion.button
                 key={ep.code}
@@ -534,52 +476,33 @@ export default function App() {
                   <span className="absolute left-2 top-2 rounded bg-black/80 px-2 py-0.5 text-[10px] font-semibold text-zinc-200">
                     {ep.code}
                   </span>
-                  <span className="absolute right-2 top-2 rounded bg-[#e5132b] px-2 py-0.5 text-[10px] font-bold text-white">
-                    {ep.badge}
-                  </span>
                 </div>
 
-                <div className="flex flex-1 flex-col justify-between p-4">
+                <div className="flex flex-1 flex-col justify-between p-3.5">
                   <div>
-                    <div className="flex items-center justify-between gap-2">
-                      <h3 className="font-display text-xl text-white">{ep.title}</h3>
-                      <span className="text-[11px] font-semibold text-emerald-400">
-                        {ep.match}
-                      </span>
-                    </div>
-                    <p className="mt-0.5 text-xs font-medium text-zinc-300">{ep.subtitle}</p>
-                    <p className="mt-2 line-clamp-3 text-xs leading-relaxed text-zinc-400">
-                      {ep.summary}
+                    <h3 className="font-display text-lg tracking-wide text-white">{ep.title}</h3>
+                    <p className="mt-0.5 text-[11px] text-zinc-300">{ep.subtitle}</p>
+                    <p className="mt-1.5 text-[11px] text-zinc-400">
+                      {ep.stack.slice(0, 3).join(", ")} •{" "}
+                      <span className="font-semibold text-emerald-400">{ep.badge}</span>
                     </p>
-                  </div>
-
-                  <div className="mt-4 flex flex-wrap gap-1.5">
-                    {ep.stack.slice(0, 3).map((tech) => (
-                      <span
-                        key={tech}
-                        className="rounded bg-white/5 px-2 py-0.5 text-[10px] text-zinc-300 ring-1 ring-white/10"
-                      >
-                        {tech}
-                      </span>
-                    ))}
                   </div>
                 </div>
               </motion.button>
             ))}
           </div>
+
+          <div className="rounded-lg border border-white/10 bg-[#111117]/80 px-4 py-2.5 text-xs text-zinc-300">
+            <span className="font-bold text-[#ff576a]">Trending Now:</span> Python • LangGraph •
+            ChromaDB • Ollama • FastAPI • Oracle Cloud (OCI) • Docker • SQL
+          </div>
         </section>
 
-        {/* Career & Academic Arc */}
-        <section id="experience" className="space-y-5">
-          <div>
-            <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#e5132b]">
-              Career &amp; Academic Arc
-            </p>
-            <h2 className="font-display text-3xl text-white sm:text-4xl">
-              Experience &amp; Education
-            </h2>
-          </div>
-
+        {/* Experience & Education */}
+        <section id="experience" className="space-y-4">
+          <h2 className="font-display text-2xl text-white sm:text-3xl">
+            Experience &amp; Education
+          </h2>
           <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
             {EXPERIENCE.map((item) => (
               <div
@@ -598,15 +521,9 @@ export default function App() {
           </div>
         </section>
 
-        {/* Technical Stack */}
-        <section id="stack" className="space-y-5">
-          <div>
-            <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#e5132b]">
-              Toolset
-            </p>
-            <h2 className="font-display text-3xl text-white sm:text-4xl">Technical Stack</h2>
-          </div>
-
+        {/* Tech Stack */}
+        <section id="stack" className="space-y-4">
+          <h2 className="font-display text-2xl text-white sm:text-3xl">Technical Stack</h2>
           <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
             {TECH_GROUPS.map((group) => (
               <div
@@ -615,12 +532,12 @@ export default function App() {
               >
                 <h3 className="font-display text-xl text-white">{group.title}</h3>
                 <div className="mt-3 flex flex-wrap gap-2">
-                  {group.items.map((item) => (
+                  {group.items.map((skill) => (
                     <span
-                      key={item}
-                      className="rounded-md bg-white/5 px-2.5 py-1 text-xs text-zinc-200 ring-1 ring-white/10"
+                      key={skill}
+                      className="rounded bg-white/5 px-2.5 py-1 text-xs text-zinc-200 ring-1 ring-white/10"
                     >
-                      {item}
+                      {skill}
                     </span>
                   ))}
                 </div>
@@ -630,23 +547,17 @@ export default function App() {
         </section>
 
         {/* Certifications & Research */}
-        <section id="credentials" className="space-y-5">
-          <div>
-            <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#e5132b]">
-              Verified &amp; Published
-            </p>
-            <h2 className="font-display text-3xl text-white sm:text-4xl">
-              Certifications &amp; Research
-            </h2>
-          </div>
-
+        <section id="credentials" className="space-y-4">
+          <h2 className="font-display text-2xl text-white sm:text-3xl">
+            Certifications &amp; Research
+          </h2>
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {CREDENTIALS.map((cred) => (
               <div
                 key={cred.title}
                 className="rounded-xl border border-white/10 bg-[#111117] p-4"
               >
-                <div className="text-[11px] font-semibold text-[#ff4d61]">{cred.meta}</div>
+                <div className="text-[11px] font-semibold text-[#ff576a]">{cred.meta}</div>
                 <div className="mt-1 text-sm font-semibold text-white">{cred.title}</div>
                 <div className="mt-1 text-xs text-zinc-400">{cred.issuer}</div>
               </div>
@@ -659,7 +570,7 @@ export default function App() {
         DEEPAK: UNBOUND • Gajula Deepak • Hyderabad, Telangana, India
       </footer>
 
-      {/* Play Intro Highlight Reel Modal */}
+      {/* Play Intro Modal */}
       <AnimatePresence>
         {introOpen && (
           <motion.div
@@ -674,11 +585,11 @@ export default function App() {
               animate={{ scale: 1, opacity: 1 }}
               exit={{ scale: 0.96, opacity: 0 }}
               onClick={(e) => e.stopPropagation()}
-              className="w-full max-w-2xl rounded-2xl border border-white/15 bg-gradient-to-b from-[#1d090e] to-[#111117] p-6 shadow-2xl"
+              className="w-full max-w-2xl rounded-2xl border border-white/15 bg-gradient-to-b from-[#24080d] to-[#111117] p-6"
             >
               <div className="flex items-center justify-between border-b border-white/10 pb-3">
-                <span className="text-xs font-bold tracking-[0.2em] text-[#ff4d61]">
-                  {activeSlide.label}
+                <span className="text-xs font-bold tracking-[0.2em] text-[#ff576a]">
+                  {slide.label}
                 </span>
                 <button
                   onClick={() => setIntroOpen(false)}
@@ -687,26 +598,20 @@ export default function App() {
                   ✕
                 </button>
               </div>
-
               <div className="py-6">
-                <div className="inline-block rounded bg-white/10 px-2.5 py-1 text-[11px] font-semibold text-emerald-400">
-                  {activeSlide.metric}
+                <div className="inline-block rounded bg-white/10 px-2.5 py-1 text-xs font-semibold text-emerald-400">
+                  {slide.metric}
                 </div>
                 <h3 className="mt-3 font-display text-3xl text-white sm:text-4xl">
-                  {activeSlide.headline}
+                  {slide.headline}
                 </h3>
-                <p className="mt-3 text-sm leading-relaxed text-zinc-300">
-                  {activeSlide.caption}
-                </p>
+                <p className="mt-3 text-sm leading-relaxed text-zinc-300">{slide.caption}</p>
               </div>
-
-              <div className="flex flex-wrap items-center justify-between gap-3 border-t border-white/10 pt-4">
-                <div className="flex items-center gap-2">
+              <div className="flex items-center justify-between border-t border-white/10 pt-4">
+                <div className="flex gap-2">
                   <button
                     onClick={() =>
-                      setIntroIndex(
-                        (prev) => (prev - 1 + INTRO_SLIDES.length) % INTRO_SLIDES.length
-                      )
+                      setIntroIndex((p) => (p - 1 + INTRO_SLIDES.length) % INTRO_SLIDES.length)
                     }
                     className="rounded border border-white/15 px-3 py-1.5 text-xs text-white hover:bg-white/10"
                   >
@@ -716,22 +621,20 @@ export default function App() {
                     onClick={() => setIntroPaused((p) => !p)}
                     className="rounded border border-white/15 px-3 py-1.5 text-xs text-white hover:bg-white/10"
                   >
-                    {introPaused ? "▶ Resume" : "❚❚ Pause"}
+                    {introPaused ? "▶ Play" : "❚❚ Pause"}
                   </button>
                   <button
-                    onClick={() => setIntroIndex((prev) => (prev + 1) % INTRO_SLIDES.length)}
+                    onClick={() => setIntroIndex((p) => (p + 1) % INTRO_SLIDES.length)}
                     className="rounded border border-white/15 px-3 py-1.5 text-xs text-white hover:bg-white/10"
                   >
                     Next →
                   </button>
                 </div>
-
-                <div className="flex items-center gap-1.5">
+                <div className="flex gap-1.5">
                   {INTRO_SLIDES.map((s, idx) => (
                     <button
                       key={s.label}
                       onClick={() => setIntroIndex(idx)}
-                      aria-label={s.label}
                       className={`h-2 rounded-full transition-all ${
                         idx === introIndex ? "w-6 bg-[#e5132b]" : "w-2 bg-white/25"
                       }`}
@@ -761,7 +664,7 @@ export default function App() {
               onClick={(e) => e.stopPropagation()}
               className="max-h-[85vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-white/15 bg-[#111117] p-6"
             >
-              <div className="flex items-start justify-between gap-4 border-b border-white/10 pb-4">
+              <div className="flex items-start justify-between border-b border-white/10 pb-4">
                 <div>
                   <h3 className="font-display text-3xl text-white">GAJULA DEEPAK</h3>
                   <p className="text-xs text-zinc-400">
@@ -776,21 +679,9 @@ export default function App() {
                   ✕
                 </button>
               </div>
-
               <div className="mt-4 space-y-4 text-xs leading-relaxed text-zinc-300">
                 <div>
-                  <div className="font-bold uppercase tracking-wider text-[#ff4d61]">
-                    Summary
-                  </div>
-                  <p className="mt-1">
-                    Postgraduate M.Tech CSE (AI &amp; ML) student and backend developer building
-                    RAG pipelines, AI security &amp; PII governance frameworks, multi-agent systems,
-                    and cloud-native ML workflows.
-                  </p>
-                </div>
-
-                <div>
-                  <div className="font-bold uppercase tracking-wider text-[#ff4d61]">
+                  <div className="font-bold uppercase tracking-wider text-[#ff576a]">
                     Internships &amp; Education
                   </div>
                   <ul className="mt-1.5 space-y-2">
@@ -812,20 +703,18 @@ export default function App() {
                     </li>
                   </ul>
                 </div>
-
                 <div>
-                  <div className="font-bold uppercase tracking-wider text-[#ff4d61]">
-                    Flagship Builds &amp; Publication
+                  <div className="font-bold uppercase tracking-wider text-[#ff576a]">
+                    Projects &amp; Publication
                   </div>
                   <p className="mt-1">
-                    AQLYNTOR v12.0, AEGIS 3.0, Zepto Support Assistant, EcoTwin AI, and peer-reviewed
-                    paper <em>&ldquo;Sentimental Analysis App with MLOps&rdquo;</em> in IJERST
-                    (Vol. 22, Issue 4(1), Oct 2026).
+                    AQLYNTOR v12.0, AEGIS 3.0, Zepto Support Assistant, EcoTwin AI, and IJERST
+                    published paper <em>&ldquo;Sentimental Analysis App with MLOps&rdquo;</em>{" "}
+                    (Oct 2026).
                   </p>
                 </div>
               </div>
-
-              <div className="mt-6 flex flex-wrap gap-3">
+              <div className="mt-6 flex gap-3">
                 <button
                   onClick={() => window.print()}
                   className="rounded bg-white px-4 py-2 text-xs font-bold text-black hover:bg-zinc-200"
@@ -857,3 +746,66 @@ export default function App() {
             className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 p-4 backdrop-blur-sm"
           >
             <motion.div
+              initial={{ scale: 0.96, opacity: 0 }}
+              animate={{ scale: 1, opacity: 1 }}
+              exit={{ scale: 0.96, opacity: 0 }}
+              onClick={(e) => e.stopPropagation()}
+              className="w-full max-w-xl overflow-hidden rounded-2xl border border-white/15 bg-[#111117]"
+            >
+              <img
+                src={selectedEpisode.thumbnail}
+                alt={selectedEpisode.title}
+                className="h-48 w-full object-cover"
+              />
+              <div className="p-6">
+                <div className="flex items-start justify-between gap-4">
+                  <div>
+                    <div className="text-xs font-bold text-[#ff576a]">
+                      {selectedEpisode.code} • {selectedEpisode.match}
+                    </div>
+                    <h3 className="font-display text-3xl text-white">{selectedEpisode.title}</h3>
+                    <p className="text-xs text-zinc-400">{selectedEpisode.subtitle}</p>
+                  </div>
+                  <button
+                    onClick={() => setSelectedEpisode(null)}
+                    className="rounded px-2 py-1 text-sm text-zinc-400 hover:bg-white/10 hover:text-white"
+                  >
+                    ✕
+                  </button>
+                </div>
+                <p className="mt-3 text-sm leading-relaxed text-zinc-300">
+                  {selectedEpisode.summary}
+                </p>
+                <ul className="mt-3 list-disc space-y-1 pl-5 text-xs text-zinc-300">
+                  {selectedEpisode.highlights.map((h) => (
+                    <li key={h}>{h}</li>
+                  ))}
+                </ul>
+                <div className="mt-4 flex flex-wrap gap-1.5">
+                  {selectedEpisode.stack.map((tech) => (
+                    <span
+                      key={tech}
+                      className="rounded bg-white/5 px-2.5 py-1 text-xs text-zinc-200 ring-1 ring-white/10"
+                    >
+                      {tech}
+                    </span>
+                  ))}
+                </div>
+                <div className="mt-5 flex justify-end">
+                  <a
+                    href={selectedEpisode.githubUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="rounded bg-[#e5132b] px-4 py-2 text-xs font-bold text-white hover:bg-[#c81025]"
+                  >
+                    Open on GitHub ↗
+                  </a>
+                </div>
+              </div>
+            </motion.div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </div>
+  );
+}
