@@ -22,6 +22,7 @@ interface IntroSlide {
 }
 
 const PORTRAIT_SOURCES = [
+  "https://raw.githubusercontent.com/DeepakGIT-CYBER/DEEPAK-UNBOUND/main/Deepak_Reddy_Professional_Portrait_2026_optimized_950.png",
   "/Deepak_Reddy_Professional_Portrait_2026_optimized_950.png",
   "/deepak-portrait.jpg",
 ];
