@@ -21,7 +21,7 @@ interface IntroSlide {
   metric: string;
 }
 
-const PORTRAIT_URL = "/deepak-portrait.jpg";
+const PORTRAIT_URL = "/Deepak_Reddy_Professional_Portrait_2026_optimized_950.png";
 
 const INTRO_SLIDES: IntroSlide[] = [
   {
